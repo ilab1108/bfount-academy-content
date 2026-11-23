@@ -156,6 +156,17 @@
       "status": "published",
       "updated": "2026-11-20T14:10:00+05:30",
       "body_file": "articles/google-ads-keyword-match-types.html"
+    },
+    {
+      "slug": "google-ads-responsive-search-ads",
+      "title": "Google Ads Responsive Search Ads: How to Write Them",
+      "meta": "How to write Google Ads responsive search ads: limits, a 15-headline worksheet, pinning rules, Ad Strength and testing for lead gen and calls.",
+      "excerpt": "Responsive search ads are the standard Google Ads text ad. Learn the limits, give every headline a job with our worksheet, pin only when required and test on cost per lead.",
+      "category": "search",
+      "author": "BFOUNT Academy Team",
+      "status": "published",
+      "updated": "2026-11-23T14:20:00+05:30",
+      "body_file": "articles/google-ads-responsive-search-ads.html"
     }
   ],
   "courses": [
