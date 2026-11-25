@@ -167,6 +167,17 @@
       "status": "published",
       "updated": "2026-11-23T14:20:00+05:30",
       "body_file": "articles/google-ads-responsive-search-ads.html"
+    },
+    {
+      "slug": "google-ads-assets-extensions",
+      "title": "Google Ads Assets: Sitelinks, Callouts & Call Assets",
+      "meta": "Google Ads assets (ad extensions) explained: sitelinks, callouts, snippets, call assets, limits and levels, plus a copyable asset plan for lead gen.",
+      "excerpt": "What every Google Ads asset type does, the limits and level rules that trip people up, and how to use call assets for lead gen and pay-per-call.",
+      "category": "search",
+      "author": "BFOUNT Academy Team",
+      "status": "published",
+      "updated": "2026-11-25T14:15:00+05:30",
+      "body_file": "articles/google-ads-assets-extensions.html"
     }
   ],
   "courses": [
