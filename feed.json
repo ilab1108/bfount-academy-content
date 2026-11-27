@@ -178,6 +178,17 @@
       "status": "published",
       "updated": "2026-11-25T14:15:00+05:30",
       "body_file": "articles/google-ads-assets-extensions.html"
+    },
+    {
+      "slug": "google-ads-location-targeting",
+      "title": "Google Ads Location Targeting: Settings That Matter",
+      "meta": "Set up Google Ads location targeting the right way: presence vs interest, exclusions, radius, bidding and a geo worksheet for lead gen and pay-per-call.",
+      "excerpt": "How to choose locations, location options and exclusions in Google Ads so you only pay for clicks and calls from areas you can actually serve.",
+      "category": "search",
+      "author": "BFOUNT Academy Team",
+      "status": "published",
+      "updated": "2026-11-27T14:15:00+05:30",
+      "body_file": "articles/google-ads-location-targeting.html"
     }
   ],
   "courses": [

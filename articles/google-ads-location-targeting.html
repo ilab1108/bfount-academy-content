@@ -1,0 +1,144 @@
+<p><strong>Quick answer:</strong> Google Ads location targeting decides where your ads can show. Pick the countries, states, cities, ZIP/postal codes or a radius you actually serve, then check the one setting most people miss: <strong>location options</strong>. For local services, lead generation and pay-per-call, set targeting to <strong>"Presence: people in or regularly in your targeted locations"</strong> rather than the default "Presence or interest", add exclusions for areas you cannot serve, and review the Locations report every week. A call from a state your buyer does not cover is not a cheap lead; it is a wasted click.</p>
+
+<p>This guide explains how location targeting works, which option to use, how exclusions and radius targets behave, how bidding by location works with Smart Bidding, and how to map a call buyer's coverage into campaign settings. It ends with a copyable geo-targeting worksheet and a weekly audit checklist.</p>
+
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#how">How Google Ads location targeting works</a></li>
+<li><a href="#options">Presence vs presence or interest</a></li>
+<li><a href="#types">Ways to target: country to radius</a></li>
+<li><a href="#exclusions">Location exclusions</a></li>
+<li><a href="#bidding">Bidding by location (and Smart Bidding)</a></li>
+<li><a href="#ppc">Location targeting for lead gen and pay-per-call</a></li>
+<li><a href="#worksheet">The geo-targeting worksheet (copy this)</a></li>
+<li><a href="#report">Reading the Locations report</a></li>
+<li><a href="#mistakes">Common mistakes</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ul>
+
+<h2 id="how">How Google Ads location targeting works</h2>
+<p>Every Search, Display, Performance Max and Demand Gen campaign has a location setting at the campaign level. When someone searches, Google estimates where they are (or what place they are interested in) using signals such as IP address, device location, past location history and the place names in the search itself. If that estimate matches a location you target, and does not match one you exclude, your ad is eligible for the auction.</p>
+<p>Three points matter in practice:</p>
+<ul>
+<li><strong>Location is an estimate.</strong> It is usually good, but borders are fuzzy. Someone on the edge of a city, using a mobile network routed elsewhere, can be placed in the wrong area. Plan for a little spill-over and police it with the report described below.</li>
+<li><strong>Targeting is set per campaign, not per ad group.</strong> If two regions need different budgets, bids, ads or phone numbers, they usually need separate campaigns.</li>
+<li><strong>Keywords and location work together.</strong> A search for "plumber in Denver" made from Chicago may still match a campaign that targets Denver, depending on your location option. That is why the next section matters more than the map.</li>
+</ul>
+<p>If you are new to campaign structure, start with <a href="/academy/google-ads-for-beginners/">Google Ads for beginners</a>, then come back here.</p>
+
+<h2 id="options">Presence vs presence or interest</h2>
+<p>Under <em>Locations &gt; Location options</em> in campaign settings, Google offers two choices for who to reach:</p>
+<table>
+<thead><tr><th>Option</th><th>Who it reaches</th><th>Use it when</th></tr></thead>
+<tbody>
+<tr><td><strong>Presence or interest</strong> (the default)</td><td>People in, regularly in, or who have shown interest in your targeted locations</td><td>Travel, tourism, real estate, relocation, education and anything people research from somewhere else before they arrive</td></tr>
+<tr><td><strong>Presence</strong></td><td>People in or regularly in your targeted locations</td><td>Local services, lead generation, pay-per-call, licensed or regulated offers, delivery areas, anything the customer must physically be inside</td></tr>
+</tbody>
+</table>
+<p>For exclusions, Google uses presence: excluding a location stops ads for people who are in, or regularly in, that area. Google's documentation says the "interest" option is no longer available for exclusions on Search, Display, Shopping and Performance Max.</p>
+<p>The default exists because it can bring more reach, and for a hotel or a university that reach is valuable. For a home-services advertiser, or a publisher sending calls to a buyer who only accepts certain states, "interest" means paying for people who are not in the area at all. Check this setting on every new campaign; it is easy to miss because it sits under a collapsed section.</p>
+
+<h2 id="types">Ways to target: country to radius</h2>
+<p>You can combine several of these in one campaign:</p>
+<ul>
+<li><strong>Countries, regions and states.</strong> The simplest choice for national offers or buyers with state-level coverage.</li>
+<li><strong>Metro areas (DMA in the US), counties and cities.</strong> Useful when a buyer or a sales team covers a market rather than a state.</li>
+<li><strong>Postal codes / ZIP codes.</strong> The most precise standard targets. You can bulk-add a list, which is ideal when a buyer gives you a ZIP coverage file.</li>
+<li><strong>Radius (proximity) targeting.</strong> A circle around an address or a pin. Good for a single storefront or service yard. Radius circles ignore borders, so they can pull in a neighbouring state or a river-separated suburb you do not serve.</li>
+<li><strong>Location groups.</strong> Targeting around your Google Business Profile locations or other place types. If you use them, keep your <a href="/academy/google-business-profile-optimization-checklist/">Google Business Profile</a> accurate, because the addresses drive the targeting.</li>
+</ul>
+<p>A practical rule: <strong>target with the same unit your coverage is defined in.</strong> If a buyer lists states, target states. If they send ZIPs, upload ZIPs. Translating ZIP coverage into a radius "roughly the same" is where wasted calls start.</p>
+
+<h2 id="exclusions">Location exclusions</h2>
+<p>Exclusions remove areas inside or next to your targets. Typical uses:</p>
+<ul>
+<li>Cut out a county, city or ZIP inside a targeted state that a buyer does not cover.</li>
+<li>Trim the edge of a radius that crosses into a state where you are not licensed.</li>
+<li>Remove areas with consistently poor lead quality after you have enough data to be sure.</li>
+</ul>
+<p>When a target and an exclusion overlap, the more specific exclusion wins for the excluded area. Location exclusions work alongside keyword controls; if people search for places you do not serve ("roofer Tampa" in a Miami campaign), also add those place names as negatives. See <a href="/academy/google-ads-negative-keywords/">Google Ads negative keywords</a> for how to build that list.</p>
+
+<h2 id="bidding">Bidding by location (and Smart Bidding)</h2>
+<p>With manual CPC or Enhanced CPC you can set a location bid adjustment, for example +20% for a city that converts well or -30% for one that converts poorly. Two rules to remember:</p>
+<ul>
+<li>If several of your targeted locations overlap for one searcher (say, a state and a city inside it), Google applies the most specific matching adjustment; it does not stack them.</li>
+<li>Smart Bidding strategies such as Maximize Conversions, Target CPA and Target ROAS do not use manual location bid adjustments on Search. Use an exclusion, not a -100% adjustment, to stop an area. Smart Bidding already uses location as a signal when it sets each bid.</li>
+</ul>
+<p>So with Smart Bidding, your levers are <strong>where you target, what you exclude, and separate campaigns with separate targets</strong> for regions with very different economics. If one state pays $45 per qualified call and another pays $25, they often deserve their own campaigns and their own CPA targets. <a href="/academy/google-ads-bidding-strategies/">Google Ads bidding strategies</a> covers how to pick the strategy itself.</p>
+
+<h2 id="ppc">Location targeting for lead gen and pay-per-call</h2>
+<p>In performance marketing the geography is usually set by someone else: the buyer's licensed states, the call center's coverage, the insurer's footprint, or the hours a call center is staffed in each time zone. Location targeting is how you obey it.</p>
+<h3>1. Start from the buyer's coverage, in writing</h3>
+<p>Get the accepted states, counties or ZIPs as a list, plus any excluded areas and the date it was last updated. Coverage changes; a list from three months ago can be wrong today.</p>
+<h3>2. Match targeting to payout tiers</h3>
+<p>If different areas pay different amounts, split campaigns by payout tier. That lets you set a realistic target cost per call for each tier instead of averaging a good region with a poor one. Work out each tier's maximum with the <a href="/academy/break-even-cpc-for-pay-per-call/">break-even CPC for pay-per-call</a> method.</p>
+<h3>3. Use presence only, plus exclusions</h3>
+<p>Set "Presence", exclude non-covered areas inside your targets, and add place-name negatives for cities outside coverage.</p>
+<h3>4. Line up time zones with call hours</h3>
+<p>Ad schedules run in the account's time zone, not the searcher's. A campaign covering both coasts can send calls at 8 a.m. Pacific to a center that opened at 9 a.m. Eastern, or the reverse at closing time. When coverage spans time zones and the buyer's hours are fixed, split campaigns by time zone and schedule each one to the buyer's staffed hours.</p>
+<h3>5. Check caller geography, not just Google's</h3>
+<p>Your call tracking platform records the caller's area code or caller-ID location; the buyer may reject calls on that basis. Compare it with Google's location data. <a href="/academy/call-tracking-101/">Call tracking 101</a> explains how to set that up and how to route out-of-area calls.</p>
+
+<h2 id="worksheet">The geo-targeting worksheet (copy this)</h2>
+<p>Fill one row per campaign before launch, and keep it next to the buyer's coverage list. It turns a coverage email into settings you can check.</p>
+<table>
+<thead><tr><th>Field</th><th>Example (final expense calls)</th><th>Your campaign</th></tr></thead>
+<tbody>
+<tr><td>Buyer / offer</td><td>Buyer A, final expense inbound</td><td></td></tr>
+<tr><td>Coverage source and date</td><td>Buyer email, 1 Nov</td><td></td></tr>
+<tr><td>Targeting unit</td><td>States</td><td></td></tr>
+<tr><td>Targets</td><td>TX, OK, AR, LA</td><td></td></tr>
+<tr><td>Exclusions</td><td>None (state-level)</td><td></td></tr>
+<tr><td>Location option</td><td>Presence</td><td></td></tr>
+<tr><td>Place-name negatives</td><td>Cities in nearby non-covered states</td><td></td></tr>
+<tr><td>Time zone and schedule</td><td>Central; Mon-Fri 9:00-18:00</td><td></td></tr>
+<tr><td>Payout per qualified call</td><td>From the buyer's insertion order</td><td></td></tr>
+<tr><td>Max cost per call</td><td>From your break-even sheet</td><td></td></tr>
+<tr><td>Bid strategy and target</td><td>Target CPA at max cost per call</td><td></td></tr>
+<tr><td>Review cadence</td><td>Locations report weekly</td><td></td></tr>
+</tbody>
+</table>
+<p>The example is illustrative; use your own buyer's coverage, payout and hours.</p>
+
+<h2 id="report">Reading the Locations report</h2>
+<p>In Google Ads, open <em>Insights and reports &gt; When and where ads showed &gt; Locations</em> (menus move occasionally; search "locations" in the account if you cannot find it). There are two views worth switching between:</p>
+<ul>
+<li><strong>Targeted locations / matched locations:</strong> which of your targets the traffic matched.</li>
+<li><strong>User locations ("where your users were"):</strong> where people actually were. Out-of-area rows here, with clicks or calls attached, are the first sign that your location option or a radius is too loose.</li>
+</ul>
+<p>Look at cost, conversions and cost per conversion by area. Only act on areas with enough volume to be meaningful; a city with three clicks tells you very little. Feed the results into your <a href="/academy/google-ads-conversion-tracking/">conversion tracking</a> review so that rejected or out-of-area calls are not counted as conversions.</p>
+
+<h3>Weekly geo audit checklist</h3>
+<ol>
+<li>Location option is still "Presence" on every lead-gen campaign.</li>
+<li>Targets match the latest coverage list from each buyer.</li>
+<li>User locations report shows no spend outside coverage (or only trace amounts).</li>
+<li>Rejected calls from the buyer are checked for location as the reason.</li>
+<li>Ad schedules still match staffed hours in each time zone.</li>
+<li>New Performance Max or Demand Gen campaigns have the same location settings as Search.</li>
+</ol>
+
+<h2 id="mistakes">Common mistakes</h2>
+<ul>
+<li><strong>Leaving the default "Presence or interest" on.</strong> The most common and most expensive one for local and lead-gen campaigns.</li>
+<li><strong>Targeting a country when coverage is a few states.</strong> Relying on keywords like "Texas" to keep traffic in Texas does not work.</li>
+<li><strong>Radius circles across borders.</strong> Check the map after you draw a radius and exclude the parts you cannot serve.</li>
+<li><strong>Using location bid adjustments with Smart Bidding and expecting them to work.</strong> They are not applied on Search; restructure campaigns instead.</li>
+<li><strong>Forgetting time zones.</strong> Calls outside staffed hours are usually unpaid.</li>
+<li><strong>Not re-checking coverage.</strong> Buyers add and drop areas; set a reminder to ask.</li>
+</ul>
+
+<h2 id="faq">FAQ</h2>
+<h3>Should I use "Presence" or "Presence or interest"?</h3>
+<p>Use "Presence" when the customer has to be in the area to buy, such as local services, lead generation and pay-per-call. Use "Presence or interest" when people plan from elsewhere, such as travel or real estate.</p>
+<h3>Can I set location targeting at ad group level?</h3>
+<p>No. Location targeting and exclusions are campaign settings. Use separate campaigns for regions that need different budgets, bids or schedules.</p>
+<h3>Do location bid adjustments work with Target CPA?</h3>
+<p>On Search, Smart Bidding strategies do not use manual location bid adjustments. Use targeting, exclusions and separate campaigns to control spend by area.</p>
+<h3>Why did I get clicks from outside my target area?</h3>
+<p>Usually because the location option is "Presence or interest", a radius extends past your service area, or Google's location estimate was imperfect. Check the user locations report, switch to "Presence" and add exclusions.</p>
+<h3>Is ZIP code targeting better than radius targeting?</h3>
+<p>Not always, but it is more precise when your coverage is defined by ZIPs. Radius targeting is quicker for a single location with a simple service area. Use whichever matches how your coverage is written.</p>
+
+<h2>Next step</h2>
+<p>Location targeting is one of the settings covered step by step in the <a href="/academy/courses/google-ads-from-zero/">Google Ads from Zero course</a>. If you run calls for buyers, the <a href="/academy/courses/pay-per-call-performance-marketing/">Pay-Per-Call Performance Marketing course</a> shows how coverage, payouts and call hours fit together. Then run your numbers in the <a href="/academy/labs/ppc-profit/">PPC Profit lab</a> or set a ceiling per lead with the <a href="/academy/labs/max-cpl/">Max CPL lab</a> before you split campaigns by region.</p>
