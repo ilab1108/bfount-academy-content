@@ -1,0 +1,154 @@
+<p><strong>Quick answer:</strong> A Google Ads ad schedule controls the days and hours a campaign is allowed to show ads. By default a campaign runs 24 hours a day, 7 days a week. If your business, call center or call buyer only answers the phone during set hours, add an ad schedule so you stop paying for clicks and calls nobody can take. Schedules run on your <strong>account's time zone</strong>, not the searcher's, you can add up to <strong>6 time blocks per day</strong> per campaign, and if you use Smart Bidding (Target CPA, Maximize conversions and similar), the schedule still limits when ads show but your manual schedule bid adjustments are ignored.</p>
+
+<p>This guide covers how ad scheduling works, how to set it up, the time-zone trap, how schedules interact with bidding and budgets, how call assets have their own separate schedule, and how to build a schedule for lead generation and pay-per-call. It ends with a copyable ad schedule planner and a weekly review checklist.</p>
+
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#what">What an ad schedule does</a></li>
+<li><a href="#when">When you should (and should not) use one</a></li>
+<li><a href="#setup">How to set up an ad schedule</a></li>
+<li><a href="#timezone">The time-zone trap</a></li>
+<li><a href="#bidding">Ad schedules, bid adjustments and Smart Bidding</a></li>
+<li><a href="#calls">Call assets have their own schedule</a></li>
+<li><a href="#ppc">Scheduling for lead gen and pay-per-call</a></li>
+<li><a href="#worksheet">The ad schedule planner (copy this)</a></li>
+<li><a href="#report">Reading day and hour data</a></li>
+<li><a href="#mistakes">Common mistakes</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ul>
+
+<h2 id="what">What an ad schedule does</h2>
+<p>An ad schedule (often called dayparting) is a campaign setting. It tells Google Ads which days of the week and which hours of those days the campaign may enter auctions. Outside the schedule, the campaign's ads are not eligible to show, so you are not charged for clicks or calls in those hours.</p>
+<p>Key facts to keep in mind:</p>
+<ul>
+<li><strong>It is set per campaign.</strong> Every ad group in the campaign follows the same schedule. If two groups of keywords need different hours, they need to be in different campaigns.</li>
+<li><strong>The default is "all days, all hours".</strong> A new campaign has no schedule until you add one.</li>
+<li><strong>Up to 6 time blocks per day.</strong> For example, Monday 08:00-12:00 and Monday 13:00-18:00 count as two blocks on Monday.</li>
+<li><strong>Times are set in 15-minute steps</strong> (on the hour, :15, :30 or :45).</li>
+<li><strong>It uses the account's time zone</strong>, which is chosen when the account is created. More on this below, because it is the most common source of mistakes.</li>
+<li><strong>Changes are not always instant.</strong> Allow some time after editing before you judge whether ads are showing at the right hours.</li>
+</ul>
+
+<h2 id="when">When you should (and should not) use one</h2>
+<p>An ad schedule is a filter. It is worth adding when there is a clear reason a click at a certain hour has little or no value. It is not a tool for guessing which hours "feel" better.</p>
+<table>
+<thead><tr><th>Situation</th><th>Use a schedule?</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Calls are the main conversion and the phone is only answered at set hours</td><td>Yes</td><td>An unanswered call is a paid click with no chance of a sale.</td></tr>
+<tr><td>Pay-per-call with a buyer who accepts calls only in business hours</td><td>Yes</td><td>Calls outside buyer hours are usually not payable.</td></tr>
+<tr><td>Lead forms followed up by a sales team the next morning</td><td>Usually no, but watch it</td><td>A night-time form lead can still convert; check whether late leads close at a lower rate before cutting hours.</td></tr>
+<tr><td>Ecommerce with online checkout</td><td>Usually no</td><td>People buy at any hour; let bidding handle value by hour.</td></tr>
+<tr><td>Small budget that runs out by mid-morning</td><td>Yes, carefully</td><td>Focusing spend on your best-staffed hours can stop the budget being spent before the team is in.</td></tr>
+</tbody>
+</table>
+
+<h2 id="setup">How to set up an ad schedule</h2>
+<ol>
+<li>In Google Ads, open the campaign and go to its <strong>Ad schedule</strong> settings (in the campaign settings, or under the audiences/schedule area of the campaign menu, depending on your view).</li>
+<li>Choose <strong>Add</strong> or edit the schedule and pick the days: all days, Monday to Friday, weekends, or individual days.</li>
+<li>Set the start and end time for each block. Add a second block on the same day if you have a break (up to 6 blocks per day).</li>
+<li>Check the time zone shown next to the schedule. It is your account's time zone.</li>
+<li>Save. Then confirm the schedule appears in the ad schedule table for the campaign.</li>
+</ol>
+<p>Tip: if you manage many campaigns, Google Ads Editor lets you copy one campaign's schedule to others, which avoids typing the same hours over and over.</p>
+
+<h2 id="timezone">The time-zone trap</h2>
+<p>Google Ads uses <strong>your account's time zone</strong> for every schedule, whatever the location of the person searching. If your account is set to Eastern Time and you target California, a schedule of 09:00-17:00 means ads start at 06:00 and stop at 14:00 Pacific. For a business that answers the phone 9 to 5 Pacific, that wastes the early hours and goes dark for the busiest part of the afternoon.</p>
+<p>How to handle it:</p>
+<ul>
+<li><strong>One time zone per campaign.</strong> If you target several US time zones, split them into separate campaigns (for example, an Eastern campaign and a Pacific campaign) and give each its own schedule, translated into your account's time zone.</li>
+<li><strong>Write hours in the customer's local time first,</strong> then convert to account time. Keep both in your planner so anyone can check the math.</li>
+<li><strong>Watch daylight saving time.</strong> Most US states change clocks, but Arizona (outside the Navajo Nation) and Hawaii do not. A schedule that was right in summer can be an hour off in winter for those areas.</li>
+<li><strong>Pair it with the right location settings.</strong> Scheduling by time zone only works if the campaign is actually limited to that area. See our guide to <a href="/academy/google-ads-location-targeting/">Google Ads location targeting</a> for the "Presence" setting and exclusions.</li>
+</ul>
+
+<h2 id="bidding">Ad schedules, bid adjustments and Smart Bidding</h2>
+<p>An ad schedule does two different jobs, and they behave differently depending on your bid strategy:</p>
+<ol>
+<li><strong>When ads are allowed to show.</strong> This is respected by every bid strategy, including Smart Bidding. If the schedule says Monday to Friday, ads will not show on Saturday.</li>
+<li><strong>Bid adjustments by time block.</strong> With manual bidding you can raise or lower bids for a block (for example, -30% in the last hour of the day). Smart Bidding strategies such as Target CPA, Target ROAS, Maximize conversions and Maximize conversion value do not use these manual schedule adjustments; they already set bids for each auction using time of day and many other signals.</li>
+</ol>
+<p>So if you use Smart Bidding, think of the schedule as an on/off switch only. If you want a campaign to be less aggressive at certain hours, the options are to remove those hours, move them to a separate campaign with a different target, or improve the conversion data so the bidding can tell good hours from bad ones. Our guide to <a href="/academy/google-ads-bidding-strategies/">Google Ads bidding strategies</a> explains how each strategy works.</p>
+<h3>Budgets and pacing</h3>
+<p>Cutting hours does not cut your daily budget. Google still aims to spend roughly your average daily budget, and over a month it paces toward about 30.4 times that amount, so the same money is concentrated into fewer hours. That usually means more competitive bids in the hours you keep. Watch cost per click and cost per lead in the first week after adding a schedule, and lower the budget if you only wanted fewer hours, not more intensity.</p>
+
+<h2 id="calls">Call assets have their own schedule</h2>
+<p>If you use call assets (the phone number or call button on Search ads), they have a <strong>separate schedule</strong> in the asset's advanced options. The campaign schedule decides when the ad shows at all; the call asset schedule decides when the phone number is attached to it.</p>
+<p>That gives you a useful combination: keep the campaign running in the evening so people can still reach the landing page or form, but set the call asset to show only while the phones are staffed. Outside those hours the ad still shows, without the call button. Remember that, like all assets, call assets do not appear on every impression, so a call asset schedule is a ceiling, not a guarantee.</p>
+<p>For more on how call assets and other assets show, see <a href="/academy/google-ads-assets-extensions/">Google Ads assets (extensions)</a>.</p>
+
+<h2 id="ppc">Scheduling for lead gen and pay-per-call</h2>
+<p>For call-driven campaigns, the right schedule starts with who answers the phone, not with your reports. Work through these questions:</p>
+<ul>
+<li><strong>Whose hours count?</strong> Your own office, an outsourced call center, or a buyer who pays per call. In pay-per-call, use the buyer's accepting hours and time zone, which are usually written into the campaign terms.</li>
+<li><strong>Is there a qualifying duration?</strong> Many pay-per-call offers only pay for calls that last past a set number of seconds. A caller who rings two minutes before close may not reach that duration. Ending ads a little before the buyer stops accepting calls (for example, 15 to 30 minutes) protects you from paying for clicks that cannot become billable calls. Pick the buffer from your own call data and the buyer's rules.</li>
+<li><strong>Do weekends differ?</strong> Many buyers have shorter Saturday hours and none on Sunday. Use separate day blocks rather than one "all days" rule.</li>
+<li><strong>Are holidays covered?</strong> Ad schedules repeat weekly and do not know about public holidays. Pause campaigns or switch the schedule manually for holidays when the buyer is closed.</li>
+<li><strong>What happens at lunch or shift change?</strong> If capacity drops, a second block per day (up to six) lets you skip the gap.</li>
+</ul>
+<p>Use <a href="/academy/call-tracking-101/">call tracking</a> to see when calls actually arrive, how long they last and which ones were answered. That data is far better than the clicks report for deciding which hours earn money. And when calls are answered, how fast you follow up on missed ones matters too; see <a href="/academy/speed-to-lead-follow-up/">speed to lead</a>.</p>
+
+<h2 id="worksheet">The ad schedule planner (copy this)</h2>
+<p>Fill in one row per campaign. Keep local hours and account hours side by side so the conversion is easy to check.</p>
+<table>
+<thead><tr><th>Field</th><th>Example</th><th>Your campaign</th></tr></thead>
+<tbody>
+<tr><td>Campaign</td><td>Final expense - Central time states</td><td></td></tr>
+<tr><td>Account time zone</td><td>Eastern Time</td><td></td></tr>
+<tr><td>Customer/buyer time zone</td><td>Central Time</td><td></td></tr>
+<tr><td>Phones answered (local)</td><td>Mon-Fri 08:00-18:00, Sat 09:00-13:00</td><td></td></tr>
+<tr><td>Buffer before close</td><td>15 minutes</td><td></td></tr>
+<tr><td>Ad schedule (local)</td><td>Mon-Fri 08:00-17:45, Sat 09:00-12:45</td><td></td></tr>
+<tr><td>Ad schedule (account time)</td><td>Mon-Fri 09:00-18:45 ET, Sat 10:00-13:45 ET</td><td></td></tr>
+<tr><td>Call asset schedule</td><td>Same as ad schedule</td><td></td></tr>
+<tr><td>Bid strategy</td><td>Target CPA (schedule = on/off only)</td><td></td></tr>
+<tr><td>Holidays to pause</td><td>Thanksgiving, Christmas Day, New Year's Day</td><td></td></tr>
+<tr><td>Review date</td><td>Every Monday</td><td></td></tr>
+</tbody>
+</table>
+<p>Note on the example: 17:45 Central is 18:45 Eastern. Schedules use 15-minute steps, so pick a buffer that lands on :00, :15, :30 or :45.</p>
+<h3>Weekly review checklist</h3>
+<ul>
+<li>Do the account-time hours still match the local hours (check after any daylight saving change)?</li>
+<li>Did any calls arrive outside answered hours? If yes, tighten the schedule or the call asset schedule.</li>
+<li>Were any calls in the last 30 minutes too short to qualify? Adjust the buffer.</li>
+<li>Did cost per click jump after the schedule was added? Check whether the budget needs lowering.</li>
+<li>Are holidays coming up in the next two weeks? Plan the pause now.</li>
+</ul>
+
+<h2 id="report">Reading day and hour data</h2>
+<p>Google Ads shows performance by day of week and hour of day (in the ad schedule view and in the reports area). Use it to spot hours with spend but no conversions. Read it with care:</p>
+<ul>
+<li><strong>Hours are shown in account time,</strong> so translate before you compare with buyer hours.</li>
+<li><strong>Small numbers mislead.</strong> One expensive evening can make an hour look terrible. Look at several weeks before cutting it.</li>
+<li><strong>Conversion lag exists.</strong> A click on Friday evening can turn into a sale on Monday. Make sure your conversion tracking counts the conversion back to the click, and judge hours on conversions, not clicks. See <a href="/academy/google-ads-conversion-tracking/">Google Ads conversion tracking</a>.</li>
+<li><strong>Calls need call data.</strong> For pay-per-call, compare paid calls by hour from your tracking platform with spend by hour from Google Ads to find hours that lose money.</li>
+</ul>
+
+<h2 id="mistakes">Common mistakes</h2>
+<ul>
+<li><strong>Forgetting the account time zone.</strong> Entering local hours directly when the account is in a different zone shifts every block.</li>
+<li><strong>Mixing time zones in one campaign.</strong> A single schedule cannot match business hours in New York and Los Angeles at the same time.</li>
+<li><strong>Adding schedule bid adjustments under Smart Bidding</strong> and expecting them to work. They are not used; only the on/off hours are.</li>
+<li><strong>Running to the last minute</strong> on a pay-per-call offer with a minimum call duration.</li>
+<li><strong>Ignoring the call asset schedule,</strong> so the call button shows when nobody can answer.</li>
+<li><strong>Cutting hours on thin data</strong> after one bad week.</li>
+<li><strong>Not planning for holidays,</strong> because the weekly schedule repeats regardless.</li>
+</ul>
+
+<h2 id="faq">FAQ</h2>
+<h3>What time zone does a Google Ads ad schedule use?</h3>
+<p>Your Google Ads account's time zone, not the searcher's. Convert your business or buyer hours into account time before entering them.</p>
+<h3>How many ad schedules can I add per day?</h3>
+<p>Up to six time blocks per day for each campaign.</p>
+<h3>Do ad schedule bid adjustments work with Target CPA?</h3>
+<p>No. Smart Bidding strategies respect the hours in your schedule but do not use manual schedule bid adjustments. Use the schedule as an on/off switch, or split hours into separate campaigns.</p>
+<h3>Does an ad schedule lower my spend?</h3>
+<p>Not by itself. Your daily budget stays the same and is spent in fewer hours. Lower the budget too if you want to spend less.</p>
+<h3>Can I show my ad but hide the phone number after hours?</h3>
+<p>Yes. Keep the campaign running and set a schedule on the call asset so the number only appears while calls are answered.</p>
+<h3>Can I set different schedules for different ad groups?</h3>
+<p>No. Ad schedules are campaign settings. Put ad groups that need different hours into separate campaigns.</p>
+
+<h2>Next step</h2>
+<p>Ad scheduling, location targeting and bidding are covered step by step in the <a href="/academy/courses/google-ads-from-zero/">Google Ads from Zero course</a>. If you send calls to buyers, the <a href="/academy/courses/pay-per-call-performance-marketing/">Pay-Per-Call Performance Marketing course</a> shows how buyer hours, durations and payouts fit together. Before you change hours, check what each hour can afford with the <a href="/academy/labs/ppc-profit/">PPC Profit lab</a> and set a ceiling per lead with the <a href="/academy/labs/max-cpl/">Max CPL lab</a>.</p>

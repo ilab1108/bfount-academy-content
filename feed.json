@@ -189,6 +189,17 @@
       "status": "published",
       "updated": "2026-11-27T14:15:00+05:30",
       "body_file": "articles/google-ads-location-targeting.html"
+    },
+    {
+      "slug": "google-ads-ad-schedule",
+      "title": "Google Ads Ad Schedule: Run Ads When Calls Get Answered",
+      "meta": "Set up a Google Ads ad schedule the right way: account time zone, 6 blocks a day, Smart Bidding limits, call asset hours and a planner for pay-per-call.",
+      "excerpt": "How to use Google Ads ad scheduling so your campaigns only run, and your call button only shows, when someone can actually answer the phone.",
+      "category": "search",
+      "author": "BFOUNT Academy Team",
+      "status": "published",
+      "updated": "2026-11-30T14:10:00+05:30",
+      "body_file": "articles/google-ads-ad-schedule.html"
     }
   ],
   "courses": [
