@@ -200,6 +200,17 @@
       "status": "published",
       "updated": "2026-11-30T14:10:00+05:30",
       "body_file": "articles/google-ads-ad-schedule.html"
+    },
+    {
+      "slug": "google-ads-search-terms-report",
+      "title": "Google Ads Search Terms Report: How to Use It Weekly",
+      "meta": "Learn how to read the Google Ads search terms report, find wasted spend, add negatives and new keywords, and review it weekly with a free triage scorecard.",
+      "excerpt": "The search terms report shows what people actually typed before clicking your ad. Here is how to read it, what to add or block, and a 20-minute weekly routine.",
+      "category": "search",
+      "author": "BFOUNT Academy Team",
+      "status": "published",
+      "updated": "2026-12-02T14:15:00+05:30",
+      "body_file": "articles/google-ads-search-terms-report.html"
     }
   ],
   "courses": [

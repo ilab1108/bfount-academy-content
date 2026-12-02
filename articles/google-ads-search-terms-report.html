@@ -1,0 +1,157 @@
+<p><strong>Quick answer:</strong> The Google Ads search terms report shows the actual searches people typed before your ad showed and got a click or impression, as opposed to the keywords you bid on. You find it under <strong>Campaigns &gt; Insights and reports &gt; Search terms</strong>. Use it every week to do two jobs: add searches that convert and are not yet keywords, and block searches that waste money by adding them as negative keywords (from a Search campaign they are added as <strong>negative exact match</strong> by default). The report does not show every search: Google leaves out low-volume terms for privacy reasons, so treat it as a large sample, not a full list.</p>
+
+<p>This guide explains what the report shows, how to open and read it, what the match type column really means, how to decide what to add, exclude or ignore, how it works for Performance Max, and how to review it for lead generation and pay-per-call. It ends with a copyable search term triage scorecard and a 20-minute weekly routine.</p>
+
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#what">What the search terms report shows</a></li>
+<li><a href="#find">How to open the report</a></li>
+<li><a href="#columns">The columns that matter</a></li>
+<li><a href="#matchtype">What the match type column really means</a></li>
+<li><a href="#hidden">Why some search terms are missing</a></li>
+<li><a href="#triage">Add, exclude or ignore: the decision rules</a></li>
+<li><a href="#scorecard">Search term triage scorecard (copy this)</a></li>
+<li><a href="#pmax">Search terms in Performance Max</a></li>
+<li><a href="#ppc">Reviewing search terms for lead gen and pay-per-call</a></li>
+<li><a href="#routine">A 20-minute weekly routine</a></li>
+<li><a href="#mistakes">Common mistakes</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ul>
+
+<h2 id="what">What the search terms report shows</h2>
+<p>A <strong>keyword</strong> is what you tell Google you want to match. A <strong>search term</strong> is what a person actually typed. With exact match the two are close; with phrase and broad match one keyword can match hundreds of different searches. If you only look at your keywords report, you see averages that hide which searches are paying their way and which are draining budget.</p>
+<p>The search terms report closes that gap. For each search that triggered your ad (and met Google's privacy thresholds), it shows the term, the keyword that matched it, how it matched, and the usual performance metrics: impressions, clicks, cost, conversions and cost per conversion.</p>
+<table>
+<thead><tr><th>Report</th><th>Answers the question</th><th>What you do with it</th></tr></thead>
+<tbody>
+<tr><td>Keywords</td><td>Which of my bids are working on average?</td><td>Adjust bids, pause weak keywords</td></tr>
+<tr><td>Search terms</td><td>What did people actually search for?</td><td>Add new keywords, add negative keywords</td></tr>
+<tr><td>Negative keywords</td><td>What have I already blocked?</td><td>Check you are not blocking good traffic</td></tr>
+</tbody>
+</table>
+<p>If you are new to how match types decide which searches you enter, read our <a href="/academy/google-ads-keyword-match-types/">Google Ads keyword match types guide</a> first. This report is where you see the results of those choices.</p>
+
+<h2 id="find">How to open the report</h2>
+<ol>
+<li>In your Google Ads account, click the <strong>Campaigns</strong> icon.</li>
+<li>In the section menu, open the <strong>Insights and reports</strong> drop-down.</li>
+<li>Click <strong>Search terms</strong>.</li>
+<li>Set the date range at the top right. For most accounts, the last 30 days is a good start; for high-volume accounts, the last 7 days.</li>
+<li>To review one campaign or ad group, select it first in the left-hand navigation so the report is filtered to it.</li>
+</ol>
+<p>Google moves menus from time to time. If the path above looks different in your account, search for "Search terms" in the account search bar.</p>
+<p>Before you start, make sure conversion tracking is working. Without it, the report only tells you what got clicks, not what produced leads or calls. Our <a href="/academy/google-ads-conversion-tracking/">Google Ads conversion tracking guide</a> covers the setup.</p>
+
+<h2 id="columns">The columns that matter</h2>
+<p>The default table can be crowded. These are the columns worth keeping, and the ones to add from the column picker:</p>
+<ul>
+<li><strong>Search term:</strong> the query that triggered the ad.</li>
+<li><strong>Match type:</strong> how the search matched your keyword (more on this below).</li>
+<li><strong>Keyword:</strong> the keyword that matched. It is not shown by default in every view, so add it. Without it you cannot tell which keyword pulled in a bad search.</li>
+<li><strong>Added/Excluded status:</strong> shows whether the term is already one of your keywords, already excluded, or neither. Labels can vary by interface version; the idea is the same.</li>
+<li><strong>Campaign and Ad group:</strong> so you add new keywords and negatives in the right place.</li>
+<li><strong>Clicks, Cost, Conversions, Cost / conv., Conv. rate:</strong> the numbers you decide with.</li>
+</ul>
+<p>Sort by <strong>Cost</strong> (highest first). The few searches at the top usually matter more than the long tail of single clicks.</p>
+
+<h2 id="matchtype">What the match type column really means</h2>
+<p>This column is the one most people misread. It does <strong>not</strong> show the match type you set on the keyword. It shows how closely the search was related to the keyword that triggered it. A broad match keyword can match a search that is identical to it, and that row will say "Exact match". A row marked "Exact match (close variant)" or "Phrase match (close variant)" means the search was a variation Google treated as the same meaning, such as a plural, misspelling or reordered words.</p>
+<p>Two practical points follow:</p>
+<ul>
+<li>To see which <em>keyword</em> match type is responsible for a bad search, look at the Keyword column, not the Match type column.</li>
+<li>Searches matched by Dynamic Search Ads or Shopping have no keyword and show as exact match. Do not read anything into that.</li>
+</ul>
+
+<h2 id="hidden">Why some search terms are missing</h2>
+<p>Add up the clicks in the report and compare them with the campaign total. They usually will not match. Google omits search terms that do not have enough query activity, to protect user privacy, and it does not publish an exact threshold. Those missing rows are often rare, long, specific searches.</p>
+<p>What this means for you:</p>
+<ul>
+<li>Do not assume that what you see is all your traffic. Some waste will never appear by name.</li>
+<li>Protect yourself with a sensible base of negatives built from the patterns you <em>can</em> see (for example "jobs", "free", "salary", "DIY"), rather than waiting for every bad search to show up.</li>
+<li>Tighter match types and a clear keyword structure reduce the share of traffic you cannot see.</li>
+</ul>
+
+<h2 id="triage">Add, exclude or ignore: the decision rules</h2>
+<p>Every search term you review should end up in one of four buckets.</p>
+<h3>1. Add as a keyword</h3>
+<p>The search has converted at an acceptable cost, it is not yet a keyword, and you want more control over its bid or ad text. Add it as exact or phrase match to the ad group whose ads fit it best. If no ad group fits, that is a sign you need a new one.</p>
+<h3>2. Add as a negative keyword</h3>
+<p>The search is clearly irrelevant (wrong product, wrong intent, job seekers, competitors you do not want, free or DIY seekers), or it has spent well past your target cost per lead with no conversions. From the report, tick the search terms, click <strong>Add as negative keyword</strong>, and choose the ad group, campaign or a shared negative keyword list. Our <a href="/academy/google-ads-negative-keywords/">Google Ads negative keywords guide</a> explains levels, lists and match types for negatives.</p>
+<p>Tip: the report adds the full term as negative exact by default. That blocks only that exact search. If the problem is one word (for example "jobs"), add that word as a phrase or broad negative instead, so it blocks every search containing it.</p>
+<h3>3. Watch</h3>
+<p>The search is relevant but has too little data to judge, or it is just over target. Leave it and look again next week.</p>
+<h3>4. Ignore</h3>
+<p>One-click, low-cost, plausibly relevant searches. Spending time on these is not worth it.</p>
+<p>How much spend without a conversion is "too much"? Use your own numbers. A common rule of thumb is to act once a search has spent about one to two times your target cost per lead with no conversion. Work out that target from your margins with the <a href="/academy/labs/max-cpl/">Max CPL lab</a>, and see our explainer on <a href="/academy/what-is-cost-per-lead/">what cost per lead is</a>.</p>
+
+<h2 id="scorecard">Search term triage scorecard (copy this)</h2>
+<p>Copy this table into a sheet. Fill in your target cost per lead (CPL) once, then score each search term with cost above a few dollars.</p>
+<table>
+<thead><tr><th>Check</th><th>If yes</th><th>Action</th></tr></thead>
+<tbody>
+<tr><td>Is the intent clearly wrong (jobs, free, DIY, wrong product, wrong place)?</td><td>Waste</td><td>Add the problem word as a phrase negative at campaign or list level</td></tr>
+<tr><td>Has it converted, and is cost/conv. at or below target CPL?</td><td>Winner</td><td>Add as exact or phrase keyword in the best-fitting ad group</td></tr>
+<tr><td>Has it converted, but cost/conv. is above target CPL?</td><td>Borderline</td><td>Watch; check ad and landing page relevance first</td></tr>
+<tr><td>No conversions, cost greater than 1-2x target CPL?</td><td>Likely waste</td><td>Add as negative exact; review the keyword that matched it</td></tr>
+<tr><td>No conversions, cost below target CPL?</td><td>Too early</td><td>Watch</td></tr>
+<tr><td>Is it a competitor or brand name?</td><td>Policy call</td><td>Decide once for the account; add to a shared list if blocking</td></tr>
+<tr><td>Did the same keyword pull in 3+ bad terms?</td><td>Keyword problem</td><td>Tighten that keyword's match type or pause it</td></tr>
+</tbody>
+</table>
+<p>Keep a "Decisions" tab with the date, search term, action and reason. After a month you will have your own negative keyword list and a record of why each one exists.</p>
+
+<h2 id="pmax">Search terms in Performance Max</h2>
+<p>Performance Max campaigns now have search terms reporting and support campaign-level negative keywords. Two limits to remember:</p>
+<ul>
+<li>Negative keywords in Performance Max apply only to Search and Shopping inventory. They do not stop the campaign from showing on Display, YouTube or other placements.</li>
+<li>Google's guidance is to use Performance Max negatives mainly for brand safety and completely irrelevant terms, and to use brand exclusions for brand searches, because heavy exclusions limit what the campaign can learn.</li>
+</ul>
+<p>If you run Search and Performance Max together, review both reports. A search that a Search campaign blocks can still be picked up by Performance Max unless you exclude it there too.</p>
+
+<h2 id="ppc">Reviewing search terms for lead gen and pay-per-call</h2>
+<p>In lead generation, a "conversion" is only useful if it is a lead someone will pay for. In pay-per-call, that means a call that meets the buyer's qualifying duration. That changes how you read the report.</p>
+<ul>
+<li><strong>Use qualified conversions.</strong> Make sure your main conversion action counts calls above the buyer's duration (for example, 90 or 120 seconds) or leads that pass validation. Otherwise the report will show "converting" searches that bring short, unpaid calls. Our <a href="/academy/call-tracking-101/">call tracking guide</a> explains how to set this up.</li>
+<li><strong>Watch for information seekers.</strong> Searches with words like "how to", "what is", "cost of", "phone number for" a specific company, or "customer service" often bring calls that are not buyers. Some of these convert well in certain verticals, so check data before blocking.</li>
+<li><strong>Watch for geography leaks.</strong> City or state names outside your buyer's coverage show up in search terms. Add them as negatives, and check your <a href="/academy/google-ads-location-targeting/">location targeting</a> settings.</li>
+<li><strong>Watch for existing customers.</strong> Searches for a brand's login, billing or support usually mean the caller already has the product. They rarely pay out.</li>
+</ul>
+<p>Before changing bids on searches that do convert, check what each lead or call can afford you with the <a href="/academy/labs/ppc-profit/">PPC Profit lab</a>.</p>
+
+<h2 id="routine">A 20-minute weekly routine</h2>
+<ol>
+<li><strong>(2 min)</strong> Open Search terms for the last 7 days (or 30 for small accounts). Add the Keyword and Added/Excluded columns if missing.</li>
+<li><strong>(3 min)</strong> Filter out rows already added or excluded. Sort by cost.</li>
+<li><strong>(8 min)</strong> Score the top 30-50 rows with the scorecard above. Add negatives in bulk; add winning keywords to the right ad groups.</li>
+<li><strong>(3 min)</strong> Look for repeated bad words across rows and add them as phrase negatives to a shared list.</li>
+<li><strong>(2 min)</strong> Check the Keyword column for any keyword that keeps pulling in bad searches. Tighten or pause it.</li>
+<li><strong>(2 min)</strong> Log decisions in your sheet with the date.</li>
+</ol>
+<p>Weekly is right for most accounts. Review more often in the first two weeks of a new campaign or after loosening match types, and after any large budget increase.</p>
+
+<h2 id="mistakes">Common mistakes</h2>
+<ul>
+<li><strong>Reviewing by clicks instead of cost.</strong> A search with many cheap clicks may matter less than one with a few expensive ones.</li>
+<li><strong>Blocking full long-tail terms one at a time.</strong> Find the problem word and block that instead.</li>
+<li><strong>Blocking too early.</strong> One click with no conversion is not evidence. Use a spend threshold tied to your target CPL.</li>
+<li><strong>Adding negatives that block your own keywords.</strong> A broad negative such as "cheap" can block good searches. Check for conflicts after adding.</li>
+<li><strong>Judging by all conversions instead of qualified ones.</strong> Short calls and junk forms make bad searches look good.</li>
+<li><strong>Forgetting Performance Max.</strong> Search campaign negatives do not apply to it.</li>
+</ul>
+
+<h2 id="faq">FAQ</h2>
+<h3>What is the difference between a keyword and a search term?</h3>
+<p>A keyword is what you bid on. A search term is the exact query someone typed that matched one of your keywords and triggered your ad.</p>
+<h3>Why don't the clicks in the search terms report add up to my campaign total?</h3>
+<p>Google omits search terms without enough query activity for privacy reasons, so some clicks are not shown by search term.</p>
+<h3>How often should I check the search terms report?</h3>
+<p>Weekly for most accounts, more often for new campaigns, after switching to broader match types or after big budget changes.</p>
+<h3>What match type do negatives added from the report use?</h3>
+<p>From a Search campaign they are added as negative exact match by default. Change it to phrase or broad if you want to block a word wherever it appears.</p>
+<h3>Can I see search terms for Performance Max?</h3>
+<p>Yes. Performance Max now has search terms reporting, and campaign-level negative keywords that apply to Search and Shopping inventory.</p>
+<h3>Should I add every converting search term as a keyword?</h3>
+<p>No. Add it when you want more control over its bid or ad text, and when its cost per conversion meets your target. Otherwise it is already working through the existing keyword.</p>
+
+<h2>Next step</h2>
+<p>The search terms report, negative keywords and match types are covered hands-on in the <a href="/academy/courses/google-ads-from-zero/">Google Ads from Zero course</a>. If you buy or sell calls, the <a href="/academy/courses/pay-per-call-performance-marketing/">Pay-Per-Call Performance Marketing course</a> shows how buyer durations and payouts decide which searches are worth paying for. Set your spend threshold for each search with the <a href="/academy/labs/max-cpl/">Max CPL lab</a> before your next review.</p>
