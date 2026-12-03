@@ -42,7 +42,7 @@ L.append({"module": 0, "title": "How social media marketing works for a business
 <tr><td>Best for</td><td>Trust, community, proof and repeat customers</td><td>Reaching new people at scale</td></tr>
 </tbody>
 </table>
-<p>This course focuses on <strong>organic social</strong>. When you are ready to add ads, the <a href="/academy/courses/meta-ads-mastery/">Meta Ads Mastery</a> course is the next step — and good organic content makes better ads, because you already know what your audience responds to.</p>
+<p>This course focuses on <strong>organic social</strong>. When you are ready to add ads, the <a href="/courses/meta-ads-mastery/">Meta Ads Mastery</a> course is the next step — and good organic content makes better ads, because you already know what your audience responds to.</p>
 <h2>Start with one business goal</h2>
 <p>"Get more followers" is not a business goal. Pick one goal that matters to the business for the next 90 days:</p>
 <ul>
@@ -95,7 +95,7 @@ L.append({"module": 0, "title": "Choosing your platforms and setting up profiles
 <tr><td>Pinterest</td><td>Home, wedding, recipes, fashion, DIY — planned purchases</td><td>Pins linking to your site</td></tr>
 </tbody>
 </table>
-<p>Three questions decide it: <strong>Where are my customers?</strong> <strong>What content can I make every week?</strong> <strong>Which platform suits how people buy what I sell?</strong> If you are building a personal brand for B2B, see <a href="/academy/courses/linkedin-personal-brand/">LinkedIn Personal Brand</a>.</p>
+<p>Three questions decide it: <strong>Where are my customers?</strong> <strong>What content can I make every week?</strong> <strong>Which platform suits how people buy what I sell?</strong> If you are building a personal brand for B2B, see <a href="/courses/linkedin-personal-brand/">LinkedIn Personal Brand</a>.</p>
 <h2>Use a business or professional account</h2>
 <p>Switch to a business, creator or professional account (or a Page on Facebook and LinkedIn). These are free and give you insights (analytics), contact buttons, scheduling and the option to run ads later. On Meta, connecting your Facebook Page and Instagram account lets you manage both — including posts, messages and insights — from Meta Business Suite.</p>
 <h2>The profile checklist</h2>
@@ -143,7 +143,7 @@ L.append({"module": 0, "title": "Content pillars, formats and a weekly calendar"
 <li>Note objections ("Is it too expensive?", "Will it work for me?") and answer them honestly.</li>
 <li>Read comments on competitors' posts and reviews for the words customers use.</li>
 </ul>
-<p>Our <a href="/academy/courses/customer-research-positioning/">Customer Research &amp; Positioning</a> course shows how to collect these questions in a structured way.</p>
+<p>Our <a href="/courses/customer-research-positioning/">Customer Research &amp; Positioning</a> course shows how to collect these questions in a structured way.</p>
 <h2>Pick two or three formats you can sustain</h2>
 <ul>
 <li><strong>Short vertical video</strong> (Reels, TikTok, Shorts): usually the best way to reach new people. Keep it tight and get to the point in the first seconds.</li>
@@ -201,7 +201,7 @@ L.append({"module": 1, "title": "Creating posts that stop the scroll: hooks, vid
 <li>The last slide gives the next step.</li>
 </ul>
 <h2>Captions that sell without shouting</h2>
-<p>A caption expands on the post and tells people what to do. Use the <strong>problem → insight → next step</strong> pattern: name a problem the reader has, share one useful insight, and finish with a single clear call to action. Write the way your customer talks. For a deeper toolkit, see <a href="/academy/courses/copywriting-that-sells/">Copywriting That Sells</a>.</p>
+<p>A caption expands on the post and tells people what to do. Use the <strong>problem → insight → next step</strong> pattern: name a problem the reader has, share one useful insight, and finish with a single clear call to action. Write the way your customer talks. For a deeper toolkit, see <a href="/courses/copywriting-that-sells/">Copywriting That Sells</a>.</p>
 <p>Hashtags and keywords: platforms increasingly use the words in your caption, on-screen text and spoken audio to understand a post and show it in search. Use a few specific, relevant hashtags and keywords rather than long lists of popular ones.</p>
 <h2>Original and honest content</h2>
 <ul>
@@ -228,7 +228,7 @@ L.append({"module": 1, "title": "Engagement, community and turning followers int
 <p>Posting and leaving is broadcasting. The accounts that grow fastest in trust treat comments and messages as conversations. Make it a daily habit:</p>
 <ul>
 <li><strong>Reply to every genuine comment</strong>, ideally with a question that keeps the conversation going.</li>
-<li><strong>Answer DMs quickly.</strong> A message is often a buying signal — the faster you reply, the more likely you win the customer. Our article on <a href="/academy/speed-to-lead-follow-up/">speed to lead</a> explains why minutes matter.</li>
+<li><strong>Answer DMs quickly.</strong> A message is often a buying signal — the faster you reply, the more likely you win the customer. Our article on <a href="/speed-to-lead-follow-up/">speed to lead</a> explains why minutes matter.</li>
 <li><strong>Engage outward:</strong> leave useful comments on posts by local businesses, partners and people in your industry. It puts your name in front of their audience.</li>
 <li><strong>Handle complaints in public, calmly:</strong> acknowledge, apologise if needed, and move the details to a private message. Others are watching how you respond.</li>
 </ul>
@@ -251,7 +251,7 @@ L.append({"module": 1, "title": "Engagement, community and turning followers int
 <li>A discount or free first session</li>
 <li>A short challenge or mini-course</li>
 </ul>
-<p>Send people to a simple landing page with one form, then follow up with a welcome email sequence. See <a href="/academy/courses/landing-pages-lead-magnets/">Landing Pages &amp; Lead Magnets</a> and our <a href="/academy/welcome-email-sequence-examples/">welcome email sequence examples</a>.</p>
+<p>Send people to a simple landing page with one form, then follow up with a welcome email sequence. See <a href="/courses/landing-pages-lead-magnets/">Landing Pages &amp; Lead Magnets</a> and our <a href="/welcome-email-sequence-examples/">welcome email sequence examples</a>.</p>
 <h2>Turn DMs into customers</h2>
 <ol>
 <li><strong>Thank and ask:</strong> "Thanks for reaching out! Is this for you or a gift?"</li>
@@ -297,7 +297,7 @@ L.append({"module": 1, "title": "Measuring social media results: metrics that ma
 <h2>Where to find the numbers</h2>
 <ul>
 <li><strong>Platform insights</strong> (free with business accounts): Instagram and Facebook insights in the app or Meta Business Suite, LinkedIn Page analytics, TikTok analytics, YouTube Studio.</li>
-<li><strong>Google Analytics 4:</strong> visits and conversions that came from social. Tag every link with UTM parameters, for example <code>?utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=spring-offer</code>. New to GA4? Take <a href="/academy/courses/ga4-for-beginners/">GA4 for Beginners</a>.</li>
+<li><strong>Google Analytics 4:</strong> visits and conversions that came from social. Tag every link with UTM parameters, for example <code>?utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=spring-offer</code>. New to GA4? Take <a href="/courses/ga4-for-beginners/">GA4 for Beginners</a>.</li>
 <li><strong>Your CRM, booking tool or spreadsheet:</strong> ask new customers "How did you hear about us?" and record the answer. Many social sales happen through DMs that analytics never sees.</li>
 </ul>
 <h2>The 30-minute monthly review</h2>
