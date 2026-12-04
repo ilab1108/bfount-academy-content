@@ -1,0 +1,150 @@
+<p><strong>Quick answer:</strong> Performance Max (PMax) is a Google Ads campaign type that runs one budget across Search, YouTube, Display, Discover, Gmail and Maps, and lets Google's automation decide where, when and with which assets to show your ads. For lead generation it works when three things are in place first: conversion tracking that counts <strong>qualified</strong> leads or calls (not every form fill), strong assets and audience signals, and guardrails such as brand exclusions, negative keywords and URL exclusions. Without those, PMax will happily find cheap, low-quality leads. With them, it can add volume your Search campaigns cannot reach.</p>
+
+<p>This guide explains how Performance Max works, when a lead gen or pay-per-call business should use it, how to set it up step by step, the controls you now have, how to read its reports, and the mistakes that burn budget. It ends with a copyable PMax readiness scorecard you can fill in before you spend a rupee or a dollar.</p>
+
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#what">What Performance Max is</a></li>
+<li><a href="#when">When to use it (and when not to)</a></li>
+<li><a href="#search">How PMax and Search campaigns share traffic</a></li>
+<li><a href="#setup">Step-by-step setup for lead generation</a></li>
+<li><a href="#assets">Asset groups, assets and audience signals</a></li>
+<li><a href="#controls">The controls you have</a></li>
+<li><a href="#reports">Reading PMax reports</a></li>
+<li><a href="#scorecard">PMax readiness scorecard</a></li>
+<li><a href="#calls">PMax for pay-per-call</a></li>
+<li><a href="#mistakes">Common mistakes</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ul>
+
+<h2 id="what">What Performance Max is</h2>
+<p>A normal Search campaign shows text ads when someone searches for a keyword you chose. A Performance Max campaign has no keyword list. Instead, you give Google:</p>
+<ul>
+<li>a <strong>conversion goal</strong> (what counts as success),</li>
+<li>a <strong>budget and bid strategy</strong> (Maximize conversions or Maximize conversion value, with an optional target CPA or target ROAS),</li>
+<li>one or more <strong>asset groups</strong> (headlines, descriptions, images, videos, logos and a final URL), and</li>
+<li><strong>signals</strong> (search themes and audience signals) that hint at who your customer is.</li>
+</ul>
+<p>Google then assembles ads from your assets and shows them across its inventory: Search, Search partners, YouTube, Display, Discover, Gmail and Maps. Bidding happens in real time for each auction, aimed at the goal you set. That is the trade: you give up direct control of keywords and placements in exchange for reach and machine-driven bidding.</p>
+
+<h2 id="when">When to use it (and when not to)</h2>
+<p>Performance Max is not a beginner's first campaign, even though Google often suggests it as one. Use this rule of thumb:</p>
+<table>
+<thead><tr><th>Situation</th><th>Use PMax?</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>No conversion tracking, or tracking counts page views and clicks</td><td>No</td><td>PMax optimises toward whatever you count. Bad data means bad leads at scale.</td></tr>
+<tr><td>Search campaigns are profitable and hitting budget limits</td><td>Yes, test it</td><td>PMax can find extra volume on YouTube, Display and Discover.</td></tr>
+<tr><td>You can import qualified leads or sales from a CRM</td><td>Yes</td><td>Offline conversion data is what lets PMax tell good leads from junk.</td></tr>
+<tr><td>Strict compliance rules on what ads and pages can say (insurance, legal, finance)</td><td>Carefully</td><td>Google can create text and pick landing pages unless you turn those options off.</td></tr>
+<tr><td>Very small budget and few conversions per month</td><td>Usually no</td><td>The bidding has too little data to learn from; tightly built Search is easier to control.</td></tr>
+</tbody>
+</table>
+<p>Google's own lead gen guidance makes the same point: the fastest way to improve lead quality is better measurement, ideally by importing offline conversions so the campaign learns which leads became customers.</p>
+
+<h2 id="search">How PMax and Search campaigns share traffic</h2>
+<p>Most lead gen accounts run PMax alongside Search, so you need to know who wins a given search. According to Google's documentation, if the searcher's query is <strong>identical to an exact match keyword</strong> in an eligible Search campaign, the Search campaign is prioritised over Performance Max. PMax search themes compete on the same level as phrase and broad match keywords, and the ad with the better Ad Rank wins.</p>
+<p>Two practical caveats. First, if your Search campaign is limited by budget, PMax can still pick up some of those searches. Second, independent analyses have found overlap even on exact match terms, so do not assume the separation is perfect. Check the PMax search terms report (below) for your most important keywords and protect your brand terms with brand exclusions.</p>
+
+<h2 id="setup">Step-by-step setup for lead generation</h2>
+<ol>
+<li><strong>Fix measurement first.</strong> Set up conversion actions for real outcomes: qualified form leads, calls over your buyer's minimum duration, booked appointments. Set low-value actions (page views, short calls) to <em>secondary</em> so they are recorded but not optimised toward. Our <a href="/academy/google-ads-conversion-tracking/">Google Ads conversion tracking guide</a> walks through this.</li>
+<li><strong>Import offline outcomes if you can.</strong> Send "qualified" or "sold" status back from your CRM with offline conversion import or enhanced conversions for leads. Even a weekly upload beats nothing.</li>
+<li><strong>Create the campaign.</strong> In Google Ads choose New campaign, pick the <strong>Leads</strong> objective, then Performance Max. Select only the conversion goals you want to optimise toward.</li>
+<li><strong>Choose bidding.</strong> Start with Maximize conversions. Add a target CPA only once the campaign has a steady flow of conversions, and set it from your real numbers: use the <a href="/academy/labs/max-cpl/">Max CPL lab</a> to work out what you can afford per lead.</li>
+<li><strong>Set locations, languages and schedule</strong> to match where your buyer or business actually accepts leads.</li>
+<li><strong>Decide on automated options.</strong> Review final URL expansion, text customisation and automatically created assets. Turn them off or add URL exclusions if your pages or wording must be approved.</li>
+<li><strong>Build one asset group per offer or service</strong>, each with its own landing page, assets, search themes and audience signals.</li>
+<li><strong>Add guardrails:</strong> brand exclusions, campaign-level negative keywords, and an account-level placement or content exclusion list.</li>
+<li><strong>Launch and leave it alone for a few weeks.</strong> Avoid big budget or target changes in the first two to three weeks while bidding learns, unless spend is clearly wasted.</li>
+</ol>
+
+<h2 id="assets">Asset groups, assets and audience signals</h2>
+<p>An asset group is a bundle of creative plus a landing page that Google mixes into ads. Supply as many good assets as allowed, because thin asset groups restrict where you can show. Current Google limits include up to <strong>15 headlines</strong> (30 characters), <strong>5 long headlines</strong> (90 characters), up to <strong>5 descriptions</strong>, up to <strong>20 images</strong> in landscape, square and portrait sizes, and up to <strong>5 videos</strong>. Check the asset requirements in your account when you build, as Google updates these specs.</p>
+<p>Tips that matter for lead gen:</p>
+<ul>
+<li><strong>Write headlines that qualify.</strong> "Free quote for homeowners in Texas" filters better than "Get a free quote". The same logic from our <a href="/academy/google-ads-responsive-search-ads/">responsive search ads guide</a> applies.</li>
+<li><strong>Upload your own video.</strong> If you do not, Google may generate a basic one from your images, which rarely looks professional. A plain 15 to 30 second phone-shot video with captions is better.</li>
+<li><strong>Use search themes</strong> to tell PMax which searches are relevant. Google now allows up to 50 per asset group. Think of them like broad keywords: your core services, not every variation.</li>
+<li><strong>Add audience signals</strong>: your customer list, website visitors, and custom segments built from search terms your best customers use. Signals are hints to speed up learning, not hard targeting; PMax can still show ads outside them.</li>
+</ul>
+
+<h2 id="controls">The controls you have</h2>
+<p>Early PMax offered very little control. That has changed, and lead gen advertisers should use every relevant option:</p>
+<table>
+<thead><tr><th>Control</th><th>What it does</th><th>Use it for</th></tr></thead>
+<tbody>
+<tr><td>Brand exclusions</td><td>Blocks Search and Shopping ads on chosen brand queries, including common misspellings and variants</td><td>Keeping your own brand traffic in a cheap brand Search campaign, or avoiding competitor brands</td></tr>
+<tr><td>Campaign-level negative keywords</td><td>Blocks Search and Shopping inventory for listed terms; shared lists can be reused across campaigns</td><td>"jobs", "free", "DIY", "salary", out-of-area cities</td></tr>
+<tr><td>Account-level negative keywords</td><td>Applies across eligible campaigns in the account</td><td>Terms you never want, in any campaign</td></tr>
+<tr><td>URL exclusions / final URL expansion off</td><td>Stops Google sending traffic to pages you did not choose</td><td>Keeping traffic on your lead form or call landing page, not your blog or careers page</td></tr>
+<tr><td>Placement and content exclusions</td><td>Blocks specific sites, apps or content types on Display and YouTube</td><td>Mobile games and low-quality apps that send accidental clicks</td></tr>
+<tr><td>Customer acquisition goal</td><td>Bids for new customers only, or values them higher</td><td>Stopping PMax from paying for people who already converted</td></tr>
+<tr><td>Location and schedule</td><td>Limits where and when ads run</td><td>Matching your buyer's hours and states; see our <a href="/academy/google-ads-ad-schedule/">ad schedule guide</a></td></tr>
+</tbody>
+</table>
+<p>For the full process of choosing which words to block, read our <a href="/academy/google-ads-negative-keywords/">negative keywords guide</a>.</p>
+
+<h2 id="reports">Reading PMax reports</h2>
+<p>Performance Max now has much better reporting than at launch. Review these weekly:</p>
+<ul>
+<li><strong>Channel performance.</strong> Shows impressions, clicks, conversions and cost by channel (Search, YouTube, Display, Discover, Gmail, Maps and Search partners). If most of your spend goes to Display with few qualified leads, that is your first lever: tighten conversion goals, exclude placements or improve assets.</li>
+<li><strong>Search terms.</strong> PMax search terms now appear in the search terms report. Use our <a href="/academy/google-ads-search-terms-report/">search terms report guide</a> to triage them and add negatives.</li>
+<li><strong>Asset performance.</strong> See which headlines, images and videos get impressions and conversions. Replace the weakest every few weeks.</li>
+<li><strong>Insights.</strong> Shows search categories and audience segments driving results, which you can feed back into search themes and Search keyword lists.</li>
+</ul>
+<p>Always judge PMax on <strong>qualified</strong> leads or billable calls, not on the raw conversion column. A campaign that doubles form fills while halving sales is worse, not better.</p>
+
+<h2 id="scorecard">PMax readiness scorecard</h2>
+<p>Copy this table into a sheet. Score each row 0 (no), 1 (partly) or 2 (yes). Launch when you score 14 or more out of 20, and fix any row scored 0 first.</p>
+<table>
+<thead><tr><th>#</th><th>Check</th><th>Score (0-2)</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Primary conversion goals count only qualified leads or calls over the billable duration</td><td></td></tr>
+<tr><td>2</td><td>Low-value actions are set to secondary</td><td></td></tr>
+<tr><td>3</td><td>Offline conversion import or enhanced conversions for leads is live</td><td></td></tr>
+<tr><td>4</td><td>Target CPA (if any) is based on a calculated maximum cost per lead</td><td></td></tr>
+<tr><td>5</td><td>Each asset group has its own offer, landing page and search themes</td><td></td></tr>
+<tr><td>6</td><td>Assets are close to the maximums, including your own video</td><td></td></tr>
+<tr><td>7</td><td>Audience signals include a customer list or website visitors</td><td></td></tr>
+<tr><td>8</td><td>Brand exclusions and campaign-level negatives are added</td><td></td></tr>
+<tr><td>9</td><td>Final URL expansion is off or URL exclusions are set</td><td></td></tr>
+<tr><td>10</td><td>A weekly review of channel, search term and asset reports is scheduled</td><td></td></tr>
+</tbody>
+</table>
+
+<h2 id="calls">PMax for pay-per-call</h2>
+<p>If you generate or buy calls, PMax needs extra care because a "call" in Google Ads is not the same as a billable call for your buyer.</p>
+<ul>
+<li><strong>Count calls by duration.</strong> Set the call conversion length to match the buyer's billable duration (for example 90 or 120 seconds), or import qualified calls from your <a href="/academy/call-tracking-101/">call tracking platform</a>.</li>
+<li><strong>Watch Display and YouTube call quality.</strong> Click-to-call from low-intent placements can produce short, confused calls. Compare call duration by channel before scaling.</li>
+<li><strong>Respect buyer hours and states.</strong> Calls outside buyer hours or from excluded states are wasted spend; schedule and location settings matter more than usual.</li>
+<li><strong>Keep compliance tight.</strong> Turn off automatically created text in regulated verticals and approve every headline yourself.</li>
+</ul>
+<p>Work out your maximum affordable cost per call with the <a href="/academy/labs/ppc-profit/">PPC Profit lab</a> before you set a target CPA.</p>
+
+<h2 id="mistakes">Common mistakes</h2>
+<ol>
+<li><strong>Launching with weak conversion tracking.</strong> PMax optimises to whatever you count. Count junk and you will get more junk.</li>
+<li><strong>Letting PMax take your brand traffic.</strong> Without brand exclusions, PMax can claim cheap branded conversions and look better than it is.</li>
+<li><strong>One asset group for everything.</strong> Mixing services means mixed signals and generic ads.</li>
+<li><strong>Changing targets every few days.</strong> Constant edits restart learning. Make changes in measured steps and give them time.</li>
+<li><strong>Judging by the platform's conversion column only.</strong> Compare against CRM or buyer data on lead quality.</li>
+<li><strong>Ignoring the channel report.</strong> It is the quickest way to see where the budget is really going.</li>
+</ol>
+
+<h2 id="faq">FAQ</h2>
+<h3>Is Performance Max good for lead generation?</h3>
+<p>It can be, once you track qualified leads rather than every form fill and feed results back from your CRM. Without that, it tends to find cheap, low-quality leads.</p>
+<h3>Does Performance Max replace Search campaigns?</h3>
+<p>No. Most lead gen accounts keep Search for core and brand keywords and use PMax to add reach. Exact match keywords identical to the search are prioritised over PMax.</p>
+<h3>Can I add negative keywords to Performance Max?</h3>
+<p>Yes. PMax supports campaign-level negative keywords and shared negative lists, which apply to Search and Shopping inventory, plus brand exclusions.</p>
+<h3>How long does Performance Max take to learn?</h3>
+<p>Plan on a few weeks before judging it, and avoid large budget or target changes during that time. Low-volume accounts take longer.</p>
+<h3>Can I see where Performance Max spends my budget?</h3>
+<p>Yes. The channel performance report breaks down cost and conversions by Search, YouTube, Display, Discover, Gmail, Maps and Search partners.</p>
+<h3>What budget do I need for Performance Max?</h3>
+<p>Google sets no fixed minimum, but the campaign needs enough budget to win several conversions a week at your target cost per lead. If it cannot, start with Search.</p>
+
+<h2>Next step</h2>
+<p>Performance Max, conversion goals and bidding are covered hands-on in the <a href="/academy/courses/google-ads-from-zero/">Google Ads from Zero course</a>, and the <a href="/academy/courses/analytics-tracking-automation/">Analytics, Tracking &amp; Automation course</a> shows how to send qualified leads back from your CRM. Before you launch, set your target with the <a href="/academy/labs/max-cpl/">Max CPL lab</a>, then fill in the readiness scorecard above. For the bidding side, see our <a href="/academy/google-ads-bidding-strategies/">Google Ads bidding strategies guide</a>.</p>

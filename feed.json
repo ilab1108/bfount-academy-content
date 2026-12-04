@@ -211,6 +211,17 @@
       "status": "published",
       "updated": "2026-12-02T14:15:00+05:30",
       "body_file": "articles/google-ads-search-terms-report.html"
+    },
+    {
+      "slug": "google-ads-performance-max",
+      "title": "Google Ads Performance Max for Lead Gen: A Practical Guide",
+      "meta": "Learn how Google Ads Performance Max works for lead generation: setup, assets, brand exclusions, negatives, channel reports and a free readiness scorecard.",
+      "excerpt": "Performance Max can add lead volume your Search campaigns cannot reach, but only with qualified-lead tracking and the right guardrails. Here is how to set it up.",
+      "category": "search",
+      "author": "BFOUNT Academy Team",
+      "status": "published",
+      "updated": "2026-12-04T14:15:00+05:30",
+      "body_file": "articles/google-ads-performance-max.html"
     }
   ],
   "courses": [
