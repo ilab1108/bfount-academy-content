@@ -222,6 +222,17 @@
       "status": "published",
       "updated": "2026-12-04T14:15:00+05:30",
       "body_file": "articles/google-ads-performance-max.html"
+    },
+    {
+      "slug": "google-ads-audience-targeting",
+      "title": "Google Ads Audience Targeting: A Lead Gen Guide",
+      "meta": "Google Ads audience targeting for lead gen: segment types, Targeting vs Observation, Smart Bidding, Customer Match, policy limits and an audience plan.",
+      "excerpt": "How to use audience segments in Google Ads lead gen campaigns: when to observe, when to target, how they work with Smart Bidding, and the policy limits for sensitive verticals.",
+      "category": "search",
+      "author": "BFOUNT Academy Team",
+      "status": "published",
+      "updated": "2026-12-07T14:20:00+05:30",
+      "body_file": "articles/google-ads-audience-targeting.html"
     }
   ],
   "courses": [
