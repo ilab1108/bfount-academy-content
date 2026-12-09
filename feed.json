@@ -233,6 +233,17 @@
       "status": "published",
       "updated": "2026-12-07T14:20:00+05:30",
       "body_file": "articles/google-ads-audience-targeting.html"
+    },
+    {
+      "slug": "google-ads-call-ads",
+      "title": "Google Ads Call Ads Are Ending: How to Switch",
+      "meta": "Google Ads call ads stop serving in February 2027. How to move to responsive search ads with call assets without losing call tracking, plus a worksheet.",
+      "excerpt": "Call ads are being retired. A step-by-step guide to moving call campaigns to responsive search ads with call assets while keeping call tracking, bidding and cost per qualified call on target.",
+      "category": "search",
+      "author": "BFOUNT Academy Team",
+      "status": "published",
+      "updated": "2026-12-09T14:15:00+05:30",
+      "body_file": "articles/google-ads-call-ads.html"
     }
   ],
   "courses": [

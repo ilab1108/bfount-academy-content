@@ -1,0 +1,126 @@
+<p><strong>Quick answer:</strong> Google is retiring call ads (the format once called call-only ads). The option to create new call ads was removed in February 2026, and Google says existing call ads will stop receiving impressions in February 2027. The replacement is a <strong>responsive search ad (RSA) with a call asset</strong> in the same ad group. If you run pay-per-call or any campaign that lives on phone calls, migrate now: build RSAs that are written to drive calls, attach a verified call asset, keep call reporting and the right call conversion in place, run both formats side by side for a few weeks, then pause the old call ads before Google does it for you.</p>
+
+<p>This guide explains what is changing, how call assets behave differently from call ads, a step-by-step migration, how to protect call tracking and bidding during the switch, and the mistakes that cost call campaigns money. It ends with a copyable migration worksheet for each ad group.</p>
+
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#what">What call ads were and what is changing</a></li>
+<li><a href="#difference">Call ads vs RSAs with call assets</a></li>
+<li><a href="#steps">Step-by-step migration</a></li>
+<li><a href="#tracking">Keeping call tracking and bidding intact</a></li>
+<li><a href="#verification">Phone number rules and verification</a></li>
+<li><a href="#worksheet">Copyable migration worksheet</a></li>
+<li><a href="#mistakes">Common mistakes</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ul>
+
+<h2 id="what">What call ads were and what is changing</h2>
+<p>Call ads are text ads built around a phone number. They show only on devices that can make calls, the number sits at the top of the ad, and the main action is a tap to call rather than a click to a website. Google renamed "call-only ads" to "call ads" in 2020, when it added an optional link to the advertiser's website. For pay-per-call buyers and local service businesses they were the cleanest format on Search: most interactions were calls, and you paid for those calls rather than for site visits that might never ring.</p>
+<p>Google's published timeline for retiring the format:</p>
+<table>
+<thead><tr><th>Date</th><th>What happens</th><th>What you should have done</th></tr></thead>
+<tbody>
+<tr><td>January 2026</td><td>New call-only ads can no longer be created or duplicated through the Google Ads API (from API v23)</td><td>Update any scripts or tools that create call ads</td></tr>
+<tr><td>February 2026</td><td>All options to create new call ads are removed from Google Ads</td><td>Build any new call campaigns with RSAs and call assets</td></tr>
+<tr><td>Until February 2027</td><td>Existing call ads keep serving and can still be managed</td><td>Test RSAs with call assets alongside them</td></tr>
+<tr><td>February 2027</td><td>Existing call ads stop receiving impressions</td><td>Have the replacement ads proven and running</td></tr>
+</tbody>
+</table>
+<p>If your account still has call ads serving, they are running on borrowed time. The safest approach is to migrate while you can still compare the two formats on live traffic, rather than on the day impressions stop.</p>
+
+<h2 id="difference">Call ads vs RSAs with call assets</h2>
+<p>The replacement is not a like-for-like swap. Understanding the differences tells you what to adjust.</p>
+<table>
+<thead><tr><th></th><th>Call ad (retiring)</th><th>RSA + call asset (replacement)</th></tr>
+</thead>
+<tbody>
+<tr><td>Main action</td><td>Tap to call</td><td>Click to website <em>or</em> tap the call button</td></tr>
+<tr><td>Devices</td><td>Call-capable devices only</td><td>All devices the campaign targets; the call option appears where Google decides it is useful</td></tr>
+<tr><td>Phone number shown</td><td>On every impression</td><td>Only when Google's system chooses to show the call asset; it does not appear on every impression</td></tr>
+<tr><td>What you pay for</td><td>Mostly calls</td><td>Clicks to the site and taps on the call button</td></tr>
+<tr><td>Landing page</td><td>Optional, mainly used for verification</td><td>Essential; many people will click through instead of calling</td></tr>
+<tr><td>Ad copy</td><td>Two headlines, two descriptions, business name</td><td>Up to 15 headlines and 4 descriptions that Google mixes</td></tr>
+</tbody>
+</table>
+<p>The practical consequence: with call ads, your cost per call was close to your cost per lead. With RSAs and call assets, part of your budget pays for website visits. Those visits only turn into revenue if the landing page converts them into calls or qualified form leads. Your migration therefore has three jobs: write ads that invite calls, build a landing page that turns clicks into calls, and measure both paths so bidding stays on target.</p>
+
+<h2 id="steps">Step-by-step migration</h2>
+<ol>
+<li><strong>List every call ad still serving.</strong> In Ads, filter by ad type. Note each ad group, its phone number, its call conversion action, its schedule and its last 30 to 90 days of calls, cost and qualified calls. That is your baseline.</li>
+<li><strong>Decide where the call asset lives.</strong> Call assets can be added at account, campaign or ad group level, and the more specific level wins. If different ad groups route to different buyers or call centres, add the asset at ad group level so each one keeps its own number.</li>
+<li><strong>Create the call asset.</strong> Use the same tracked number your call ad used (or a new tracked number from your call platform), set the country, turn on call reporting where it is available, and choose the call conversion action (see the next section).</li>
+<li><strong>Schedule the asset to staffed hours.</strong> A call button that rings an empty floor wastes money and annoys buyers. Match the asset schedule to the hours your buyer or centre accepts calls; our <a href="/academy/google-ads-ad-schedule/">ad schedule guide</a> covers time zones and bid timing.</li>
+<li><strong>Write call-first RSAs.</strong> Pin a headline that names the action ("Call for a Free Quote", "Speak to a Licensed Agent") if you need it to show every time, and include headlines about phone availability, response speed and what happens on the call. Keep claims true and reflected on the landing page. Our <a href="/academy/google-ads-responsive-search-ads/">responsive search ads guide</a> explains pinning and asset strength.</li>
+<li><strong>Build or fix the landing page.</strong> Put a tap-to-call number above the fold on mobile, use dynamic number insertion if your call platform supports it so web-driven calls are tracked too, and show the same number in plain text so Google can verify it.</li>
+<li><strong>Run both formats side by side.</strong> Leave the call ad active next to the new RSA for a fixed test window, long enough for each to collect a meaningful number of qualified calls. Compare cost per qualified call, not cost per click.</li>
+<li><strong>Pause the call ads.</strong> Once the RSA is at or near your target, pause the old ads yourself. Do not wait for February 2027.</li>
+</ol>
+
+<h2 id="tracking">Keeping call tracking and bidding intact</h2>
+<p>A migration that breaks conversion data will send Smart Bidding in the wrong direction for weeks. Check three things.</p>
+<h3>1. Calls from the ad</h3>
+<p>With call reporting on, Google uses a Google forwarding number to record calls from the call asset. Call reporting is available on the Search Network and only in certain countries. The default "Calls from ads" conversion counts calls to the forwarding number that last longer than 60 seconds, and you can change that minimum length. For pay-per-call, set it to the buyer's billable duration so Google counts the calls you are actually paid for. Google has also introduced AI-based qualification of call leads that uses call recordings where recording is turned on; if it is available in your account, review how it decides a qualified call before relying on it for bidding.</p>
+<h3>2. Calls from the website</h3>
+<p>Under call ads, almost every lead came straight from the ad. Under RSAs, some callers will land on your site first. Track those calls with either Google's website call conversion (which swaps the number on your page) or your own call platform's dynamic number insertion, then import qualified calls back into Google Ads. <a href="/academy/call-tracking-101/">Call Tracking 101</a> explains the options, and the <a href="/academy/google-ads-conversion-tracking/">Google Ads conversion tracking guide</a> covers setting primary and secondary actions.</p>
+<h3>3. One primary goal</h3>
+<p>If your bidding strategy optimises to "calls", make sure both the ad call conversion and the website call conversion are primary, and that low-value actions such as page views are secondary. Otherwise the new RSA traffic can look worse or better than it really is.</p>
+
+<h2 id="verification">Phone number rules and verification</h2>
+<p>Google's call ad and call asset requirements apply to the replacement too. The essentials:</p>
+<ul>
+<li>The number must be in service and belong to, or be authorised by, the business being advertised.</li>
+<li>Premium-rate numbers and vanity numbers are not accepted; shared-cost numbers need a disclaimer.</li>
+<li>Google must verify the number. The usual route is to show the number as text (not inside an image) on a page on the same domain as your ad, or to prove you own the domain, which helps when your page uses dynamic number insertion.</li>
+<li>Enter the number exactly, in the correct international format for the country. After you fix an unverified number, Google says the status can take up to three days to update.</li>
+</ul>
+<p>For pay-per-call publishers, the "relates to the advertised business" rule matters most: the number must route to a business that is entitled to take those calls, and the ad and landing page must say who the caller will speak to. Sensitive verticals such as insurance, health and debt have their own policies on top; check them before launch.</p>
+
+<h2 id="worksheet">Copyable migration worksheet</h2>
+<p>Fill in one row per ad group that still has a call ad. The example uses a fictional final expense insurance campaign; replace every figure with your own data.</p>
+<table>
+<thead><tr><th>Field</th><th>Example</th><th>Yours</th></tr></thead>
+<tbody>
+<tr><td>Campaign / ad group</td><td>Final Expense / Burial Insurance</td><td></td></tr>
+<tr><td>Call ad baseline (last 60 days): cost, calls, qualified calls</td><td>Pull from your account</td><td></td></tr>
+<tr><td>Baseline cost per qualified call</td><td>Cost ÷ qualified calls</td><td></td></tr>
+<tr><td>Max cost per qualified call you can afford</td><td>From the Max CPL lab</td><td></td></tr>
+<tr><td>Call asset level and number</td><td>Ad group; tracked number routed to buyer A</td><td></td></tr>
+<tr><td>Asset schedule</td><td>Buyer's open hours, in the account's time zone</td><td></td></tr>
+<tr><td>Call conversion minimum length</td><td>Buyer's billable duration</td><td></td></tr>
+<tr><td>Website call tracking</td><td>DNI from call platform, qualified calls imported</td><td></td></tr>
+<tr><td>RSA call headlines (pinned if needed)</td><td>"Speak to a Licensed Agent", "Call for Free Quotes"</td><td></td></tr>
+<tr><td>Test window and decision rule</td><td>Run side by side until each has enough qualified calls; keep the RSA if its cost per qualified call is within target</td><td></td></tr>
+<tr><td>Date call ad paused</td><td>Before February 2027</td><td></td></tr>
+</tbody>
+</table>
+<p>The decision line is the one that matters. Use a simple blended formula so website traffic is not ignored:</p>
+<blockquote><p>Blended cost per qualified lead = total RSA cost ÷ (qualified calls from the ad + qualified calls from the website + qualified form leads)</p></blockquote>
+<p>If that figure sits above your maximum, fix the landing page and call headlines before raising bids. If it sits below, you have room to grow volume. The <a href="/academy/labs/ppc-profit/">PPC Profit lab</a> shows what that margin means in money.</p>
+
+<h2 id="mistakes">Common mistakes</h2>
+<ul>
+<li><strong>Treating it as a copy-and-paste job.</strong> An RSA with the old call ad's two headlines will not behave like a call ad. Write for calls and build a page for clicks.</li>
+<li><strong>Losing the number at ad group level.</strong> If routing differs by ad group and the new asset is only at campaign level, calls go to the wrong buyer.</li>
+<li><strong>Leaving the 60-second default.</strong> If your buyer pays on 90 or 120 seconds, the default counts calls you will not be paid for and teaches bidding the wrong lesson.</li>
+<li><strong>Ignoring desktop.</strong> RSAs can show on desktop, where calling is less likely. Check device performance and adjust bids or campaign structure if desktop clicks do not turn into calls or leads.</li>
+<li><strong>Forgetting the asset schedule.</strong> Call ads you scheduled to open hours may have relied on the campaign schedule. Make sure the new call asset follows the same hours.</li>
+<li><strong>Judging the test on clicks.</strong> Click-through rate will look better on RSAs. The only fair comparison is cost per qualified call or lead.</li>
+<li><strong>Waiting for the cutoff.</strong> When call ads stop serving, you lose the comparison and may lose volume while the new ads learn.</li>
+</ul>
+
+<h2 id="faq">FAQ</h2>
+<h3>Can I still create call ads in Google Ads?</h3>
+<p>No. Google removed the options to create new call ads in February 2026. Existing ones can keep running until February 2027.</p>
+<h3>What happens to my call ads in February 2027?</h3>
+<p>Google says existing call ads will stop receiving impressions. Campaigns that depend on them will lose that traffic unless RSAs with call assets are already running.</p>
+<h3>Will a call asset show every time my RSA shows?</h3>
+<p>No. Google decides at auction time whether to show the call asset, so some impressions will show only the website link. That is why the landing page needs a clear, tracked phone number.</p>
+<h3>Do I pay when someone taps the call button?</h3>
+<p>Yes. A tap on the call button is charged like a click, the same as a click on the headline.</p>
+<h3>Is this the same as a "call campaign" in Google Ads?</h3>
+<p>Google's interface may still offer a campaign goal for phone calls, but the ads inside it are now RSAs with call assets rather than call ads. Check what your account shows when you create a campaign.</p>
+<h3>Does Performance Max replace call ads?</h3>
+<p>It can generate calls through call assets, but it gives you less control over queries and placements. For pay-per-call, most buyers keep calls on Search first; see our <a href="/academy/google-ads-performance-max/">Performance Max guide</a> before moving call budgets.</p>
+
+<h2>Next step</h2>
+<p>Search campaign setup, RSAs and call assets are taught hands-on in the <a href="/academy/courses/google-ads-from-zero/">Google Ads from Zero course</a>, and the <a href="/academy/courses/analytics-tracking-automation/">Analytics, Tracking &amp; Automation course</a> covers call tracking, dynamic number insertion and offline conversion imports. Before you set your test's decision rule, work out your ceiling in the <a href="/academy/labs/max-cpl/">Max CPL lab</a>. If you buy or sell calls, our <a href="/academy/google-ads-pay-per-call/">Google Ads for pay-per-call guide</a> shows how the whole campaign fits together, and the <a href="/academy/google-ads-assets-extensions/">Google Ads assets guide</a> covers the other assets to add alongside your call asset.</p>
