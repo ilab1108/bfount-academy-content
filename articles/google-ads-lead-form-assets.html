@@ -1,0 +1,144 @@
+<p><strong>Quick answer:</strong> A Google Ads lead form asset adds a "contact me" form directly to your ad, so a searcher can send their details without loading your landing page. Google can prefill the form with the name, email or phone number from the person's Google account, which makes submitting fast. That speed is the strength and the risk: lead form assets usually produce cheaper leads, but lower intent ones, unless you add qualifying questions, choose the "More qualified" setting, push leads into your CRM within minutes and feed lead quality back to Google.</p>
+
+<p>This guide covers when a lead form beats a landing page, eligibility, a step-by-step setup, how to get leads out of Google Ads (CSV, webhook, CRM), how to track and bid on <em>qualified</em> leads rather than raw submissions, and the mistakes that fill a CRM with junk. It ends with a copyable build worksheet.</p>
+
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#what">What a lead form asset is</a></li>
+<li><a href="#when">Lead form vs landing page: when to use which</a></li>
+<li><a href="#eligibility">Eligibility and requirements</a></li>
+<li><a href="#setup">Step-by-step setup</a></li>
+<li><a href="#export">Getting leads out: CSV, webhook and CRM</a></li>
+<li><a href="#quality">Tracking and bidding on qualified leads</a></li>
+<li><a href="#worksheet">Copyable lead form build worksheet</a></li>
+<li><a href="#mistakes">Common mistakes</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ul>
+
+<h2 id="what">What a lead form asset is</h2>
+<p>A lead form asset is one of the Google Ads assets (formerly "extensions") you can attach to a campaign. When it shows, the ad carries a call to action such as "Get quote" or "Apply now". Tapping it opens a Google-hosted form with your headline, a short description, the contact fields you chose, any custom questions, and a link to your privacy policy. After submitting, the person sees your own confirmation message and, optionally, a button to visit your site or download something.</p>
+<p>Three things make it different from a normal click to your website:</p>
+<ul>
+<li><strong>No page load.</strong> The form opens inside Google's interface, which removes a step where mobile users often drop off.</li>
+<li><strong>Prefilled details.</strong> Google can fill in information the person has in their Google account, so submitting can take a couple of taps.</li>
+<li><strong>Leads live in Google Ads first.</strong> Submissions are stored in your account, not on your server, until you download them or send them onward with a webhook or integration.</li>
+</ul>
+<p>Lead forms are mainly used with Search and Performance Max campaigns. Google's help pages have also referenced other campaign types over time, so check which campaign types your account lets you attach a form to. Only one lead form can be used per campaign, and a lead form added at campaign level overrides one set at account level.</p>
+
+<h2 id="when">Lead form vs landing page: when to use which</h2>
+<p>A lead form is not an upgrade on a landing page; it is a different trade-off. Use this table to decide per campaign.</p>
+<table>
+<thead><tr><th>Situation</th><th>Better fit</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Simple, urgent local services (locksmith, plumbing, removals)</td><td>Lead form, plus a call asset</td><td>Searchers want a callback fast and do not need to read much</td></tr>
+<tr><td>High-consideration offer (insurance, finance, B2B software)</td><td>Landing page first; test a lead form with qualifying questions</td><td>People need proof, pricing context and trust signals before sharing details</td></tr>
+<tr><td>Strict consent wording required (regulated calls, telemarketing)</td><td>Landing page you control</td><td>You need exact consent language and records; check that a Google-hosted form meets your rules before using it</td></tr>
+<tr><td>Slow or poor mobile landing page you cannot fix quickly</td><td>Lead form</td><td>Removes the page load from the path</td></tr>
+<tr><td>You sell leads on to buyers with strict quality terms</td><td>Landing page with validation, or a lead form with "More qualified" and tight questions</td><td>Fast, prefilled submissions raise return rates if left unfiltered</td></tr>
+<tr><td>No CRM or no one to call leads back within the hour</td><td>Fix follow-up first</td><td>Any lead goes cold without fast contact; form leads go cold fastest</td></tr>
+</tbody>
+</table>
+<p>The common pattern in lead generation is to run both: the ad keeps its normal final URL, and the lead form asset gives a second, faster route. You then compare cost per <em>qualified</em> lead between the two routes, not cost per submission.</p>
+
+<h2 id="eligibility">Eligibility and requirements</h2>
+<p>Google restricts lead forms to advertisers it trusts with personal data. The rules changed during 2026, and Google's own pages do not fully agree, so treat this as a checklist and confirm in your account:</p>
+<ul>
+<li><strong>Policy history.</strong> The account needs a good history of policy compliance.</li>
+<li><strong>Spend threshold.</strong> Lead forms used to require more than USD 50,000 total spend in Google Ads. Trade press reported in 2026 that Google removed this condition from the "About lead form assets" help page, but the separate lead form requirements policy page has still listed it. If the option to create a lead form does not appear, this is a likely reason.</li>
+<li><strong>Advertiser verification.</strong> Advertisers above certain spend levels must complete Google's advertiser verification program to use lead forms.</li>
+<li><strong>Sensitive categories.</strong> Some verticals, such as sensitive health or financial topics, may be restricted or blocked from using lead forms. Check the policy page for your vertical.</li>
+<li><strong>Privacy policy URL.</strong> Required for every form and shown at the bottom of it. It should explain what you do with the data, including whether you share leads with third parties.</li>
+</ul>
+<p>If you are a publisher or agency selling leads on, be careful: the form shows <em>your</em> business name and privacy policy, so the person must be told clearly who will contact them. If a buyer will make the call, your consent wording must cover that. Our <a href="/academy/tcpa-consent-for-call-centers/">TCPA consent guide for call centers</a> explains why this matters for US telemarketing.</p>
+
+<h2 id="setup">Step-by-step setup</h2>
+<ol>
+<li><strong>Go to Assets.</strong> In Google Ads, open Campaigns, then Assets, and add a lead form. Choose whether it applies to the whole account or to specific campaigns. Campaign level gives you more control, and only one form can be active per campaign.</li>
+<li><strong>Pick the call to action.</strong> Choose the button text that matches the offer ("Get quote", "Book now", "Apply now", "Request demo" and similar), and add a short line of supporting text if offered.</li>
+<li><strong>Write the form headline and description.</strong> The headline is short (Google's best-practice page describes a 30-character headline), so state the offer, not your brand: "Free roof repair quote" beats "Welcome to Smith Roofing". Use the description to say what happens next and how fast: "A local roofer will call you within 1 hour on weekdays."</li>
+<li><strong>Choose contact fields.</strong> Ask only for what you will use. Name and phone for a callback business; name and work email for B2B. Every extra field lowers volume.</li>
+<li><strong>Add qualifying questions.</strong> Google offers pre-written questions for many industries and lets you add custom questions with multiple-choice answers; the API reference allows up to five custom questions per form. Use them to filter: postcode or service area, budget band, timeline, homeowner or renter, company size. Multiple choice is better than free text because it keeps answers clean for routing.</li>
+<li><strong>Add the privacy policy URL.</strong> Use the page that matches how you actually handle the data.</li>
+<li><strong>Write the submission message.</strong> Thank them, repeat what happens next, and give a fallback: "Prefer to talk now? Call 0800 000 000." Optionally add a button to your site.</li>
+<li><strong>Choose "More volume" or "More qualified".</strong> "More qualified" adds a review step before submission, which usually means fewer, more deliberate leads. For most lead generation where leads are sold or called, start with "More qualified" and only switch if volume is too low.</li>
+<li><strong>Set up delivery before launch.</strong> Connect a webhook or CRM integration (next section) and send test data so you know leads arrive.</li>
+<li><strong>Check bidding.</strong> Google recommends a conversion-focused bid strategy for campaigns with lead forms. Make sure the conversion it optimizes toward is the one you actually want (see the tracking section).</li>
+</ol>
+
+<h2 id="export">Getting leads out: CSV, webhook and CRM</h2>
+<p>Leads sitting inside Google Ads are worth nothing until someone contacts them. Google provides several routes:</p>
+<table>
+<thead><tr><th>Method</th><th>Speed</th><th>Good for</th><th>Watch out for</th></tr></thead>
+<tbody>
+<tr><td>Manual CSV download</td><td>Whenever someone remembers</td><td>Testing, very low volume</td><td>Downloads only cover a recent window (Google's pages mention 30 days for CSV and 60 days for stored leads), so leads can expire</td></tr>
+<tr><td>Native CRM integrations</td><td>Near real time</td><td>Teams already on a supported CRM</td><td>Check field mapping, especially custom question answers</td></tr>
+<tr><td>Zapier or similar connectors</td><td>Near real time</td><td>Small teams sending leads to sheets, email or SMS alerts</td><td>Monitor for failed tasks; a broken zap fails silently</td></tr>
+<tr><td>Webhook</td><td>Real time</td><td>Lead buyers, call centers, custom routing</td><td>Validate the key Google sends with each lead and log every payload</td></tr>
+<tr><td>Google Ads API</td><td>Scheduled pulls</td><td>Agencies and larger accounts</td><td>Needs developer time and API access</td></tr>
+</tbody>
+</table>
+<p>For a webhook, you give Google your endpoint URL and a key; Google sends the key with each lead so your system can confirm the lead came from your form. Use the "send test data" option, check that test leads are tagged as test data in your CRM, and make sure the payload's click ID (GCLID) is stored with every lead. You will need that ID later to import lead quality back into Google Ads.</p>
+<p>Whatever route you choose, set an alert for "no leads received in X hours" during active hours. The most expensive lead form failure is a delivery break nobody notices for a week. Speed matters too: our <a href="/academy/speed-to-lead-follow-up/">speed-to-lead guide</a> explains why the first hour decides most outcomes.</p>
+
+<h2 id="quality">Tracking and bidding on qualified leads</h2>
+<p>Google Ads can count lead form submissions as conversions, and that is the trap. If bidding optimizes toward raw submissions, it learns to find people who tap "submit" easily, not people who buy. The fix is to tell Google which leads turned into something:</p>
+<ol>
+<li><strong>Keep the submission conversion, but as secondary</strong> once you have a better signal, so it is reported but not optimized toward.</li>
+<li><strong>Record outcomes in the CRM</strong> against the stored GCLID: contacted, qualified, sold or billable, rejected.</li>
+<li><strong>Import qualified outcomes as offline conversions</strong> and make that the primary conversion for the campaign, with a value if leads differ in worth.</li>
+<li><strong>Compare routes fairly.</strong> Report cost per qualified lead for form leads and landing page leads side by side, not cost per submission.</li>
+</ol>
+<p>Our <a href="/academy/google-ads-conversion-tracking/">Google Ads conversion tracking guide</a> covers primary and secondary conversions and offline imports in detail. To see what a qualified lead can cost while staying profitable, use the <a href="/academy/labs/max-cpl/">Max CPL lab</a>, then check the whole campaign in the <a href="/academy/labs/ppc-profit/">PPC Profit lab</a>.</p>
+<p>A simple way to judge a lead form test:</p>
+<blockquote><p>Cost per qualified lead = total spend on the route ÷ leads from that route that passed your qualification step</p></blockquote>
+<p>If the form produces leads at half the cost per submission but only a third as many pass qualification, it is the more expensive route. Decide the qualification rule before the test starts, so nobody moves the goalposts after seeing the numbers.</p>
+
+<h2 id="worksheet">Copyable lead form build worksheet</h2>
+<p>Fill this in before you open the Google Ads interface. It forces the decisions that most rushed lead forms skip.</p>
+<table>
+<thead><tr><th>Field</th><th>Your answer</th><th>Rule of thumb</th></tr></thead>
+<tbody>
+<tr><td>Campaign(s) the form attaches to</td><td></td><td>One form per campaign; campaign level beats account level</td></tr>
+<tr><td>Call to action</td><td></td><td>Matches the offer, not generic "Learn more"</td></tr>
+<tr><td>Headline</td><td></td><td>The offer in about 30 characters</td></tr>
+<tr><td>Description</td><td></td><td>What happens next and how fast</td></tr>
+<tr><td>Contact fields</td><td></td><td>Only fields you will use within 24 hours</td></tr>
+<tr><td>Qualifying question 1 (area / eligibility)</td><td></td><td>Multiple choice; removes out-of-area leads</td></tr>
+<tr><td>Qualifying question 2 (timeline / budget)</td><td></td><td>Multiple choice; supports routing and scoring</td></tr>
+<tr><td>Privacy policy URL and who will contact the lead</td><td></td><td>Names any third party that will call</td></tr>
+<tr><td>Submission message and fallback phone</td><td></td><td>Repeats the promise; offers a call option</td></tr>
+<tr><td>Volume vs qualified setting</td><td></td><td>Start with "More qualified" for sold or called leads</td></tr>
+<tr><td>Delivery method and test date</td><td></td><td>Webhook or CRM, tested with test data before launch</td></tr>
+<tr><td>Alert if no leads for</td><td></td><td>A set number of hours during active hours</td></tr>
+<tr><td>Follow-up owner and target time</td><td></td><td>A named person; contact within the hour</td></tr>
+<tr><td>Qualification rule and primary conversion</td><td></td><td>Offline import of qualified leads, decided before launch</td></tr>
+</tbody>
+</table>
+
+<h2 id="mistakes">Common mistakes</h2>
+<ul>
+<li><strong>Bidding on submissions forever.</strong> Fine for the first weeks of data; harmful once you know which leads convert.</li>
+<li><strong>No qualifying questions.</strong> Prefilled forms make submitting almost effortless, which invites accidental and low-intent leads.</li>
+<li><strong>Relying on CSV downloads.</strong> Leads age and expire, and a lead called three days later is rarely worth what you paid.</li>
+<li><strong>Webhook never tested end to end.</strong> Test data arriving is not the same as custom question answers mapping into the right CRM fields.</li>
+<li><strong>Vague submission message.</strong> If people do not know who will call and when, they ignore unknown numbers.</li>
+<li><strong>Dropping the GCLID.</strong> Without it you cannot import quality back, and bidding stays blind.</li>
+<li><strong>Judging the form on cost per lead alone.</strong> Compare cost per qualified lead against the landing page route, the same way you would compare any <a href="/academy/google-ads-assets-extensions/">Google Ads asset</a> by outcome rather than clicks.</li>
+</ul>
+
+<h2 id="faq">FAQ</h2>
+<h3>Why can't I see the option to create a lead form?</h3>
+<p>Usually eligibility: the account's policy history, spend level, verification status or a restricted vertical. Google's help and policy pages changed in 2026 and do not fully agree on the spend threshold, so check both and your account's Assets view.</p>
+<h3>Which campaigns can use lead form assets?</h3>
+<p>Search and Performance Max are the main ones. Google's documentation has mentioned other campaign types at different times, so confirm in your account. Only one form can run per campaign. If you use Performance Max, read our <a href="/academy/google-ads-performance-max/">Performance Max guide</a> first, because it gives less control over where the form appears.</p>
+<h3>How long are leads kept in Google Ads?</h3>
+<p>Not long enough to rely on. Google's help pages mention a 30-day window for CSV downloads and 60 days of stored lead data. Send leads to your CRM automatically instead.</p>
+<h3>Should I choose "More volume" or "More qualified"?</h3>
+<p>For leads you sell on or call, start with "More qualified". It adds a review step, so you get fewer leads with clearer intent. Switch to "More volume" only if qualified volume is too low and your follow-up can handle more filtering.</p>
+<h3>Are lead form leads worse than landing page leads?</h3>
+<p>Often lower intent per submission, but not always more expensive per qualified lead. Measure cost per qualified lead for both routes over the same period before deciding.</p>
+<h3>How is this different from Meta lead ads?</h3>
+<p>The idea is the same, but Google lead forms appear on people actively searching, while Meta lead ads reach people scrolling a feed. See our <a href="/academy/facebook-lead-ads-guide/">Facebook lead ads guide</a> for the Meta side.</p>
+
+<h2>Next step</h2>
+<p>Campaign setup, assets and bidding are taught hands-on in the <a href="/academy/courses/google-ads-from-zero/">Google Ads from Zero course</a>. To build the landing page your form competes against, take the <a href="/academy/courses/landing-pages-lead-magnets/">Landing Pages &amp; Lead Magnets course</a>, and the <a href="/academy/courses/analytics-tracking-automation/">Analytics, Tracking &amp; Automation course</a> covers webhooks, CRM routing and offline conversion imports. Before launching, work out your break-even cost per qualified lead in the <a href="/academy/labs/max-cpl/">Max CPL lab</a>.</p>

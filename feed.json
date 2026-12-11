@@ -244,6 +244,17 @@
       "status": "published",
       "updated": "2026-12-09T14:15:00+05:30",
       "body_file": "articles/google-ads-call-ads.html"
+    },
+    {
+      "slug": "google-ads-lead-form-assets",
+      "title": "Google Ads Lead Form Assets: Setup and Lead Quality Guide",
+      "meta": "Set up Google Ads lead form assets that bring qualified leads: eligibility, qualifying questions, webhooks, CRM routing and bidding on real lead quality.",
+      "excerpt": "How to set up Google Ads lead form assets, get leads into your CRM in real time, and bid on qualified leads instead of raw form submissions.",
+      "category": "search",
+      "author": "BFOUNT Academy Team",
+      "status": "published",
+      "updated": "2026-12-11T14:15:00+05:30",
+      "body_file": "articles/google-ads-lead-form-assets.html"
     }
   ],
   "courses": [
