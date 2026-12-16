@@ -255,6 +255,17 @@
       "status": "published",
       "updated": "2026-12-11T14:15:00+05:30",
       "body_file": "articles/google-ads-lead-form-assets.html"
+    },
+    {
+      "slug": "google-ads-offline-conversion-import",
+      "title": "Google Ads Offline Conversion Import: Lead Gen Guide",
+      "meta": "Import qualified leads and sales into Google Ads: GCLID vs enhanced conversions for leads, the 2026 Data Manager change, setup steps and a worksheet.",
+      "excerpt": "How to send qualified leads and sales from your CRM back to Google Ads so Smart Bidding optimises for real outcomes, including the 2026 Data Manager API change.",
+      "category": "tracking",
+      "author": "BFOUNT Academy Team",
+      "status": "published",
+      "updated": "2026-12-16T14:15:00+05:30",
+      "body_file": "articles/google-ads-offline-conversion-import.html"
     }
   ],
   "courses": [

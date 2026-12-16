@@ -1,0 +1,143 @@
+<p><strong>Quick answer:</strong> Offline conversion import lets you tell Google Ads which clicks turned into qualified leads, appointments or sales after the person left your website. You capture the Google click ID (GCLID) when the lead arrives, store it in your CRM, and upload the outcomes to an "Import from clicks" conversion action, ideally every day. Google now treats plain GCLID import as the legacy route: enhanced conversions for leads (which matches hashed first-party data such as email) is the recommended upgrade, and since 15 June 2026 new API integrations go through the Data Manager API. Done well, it lets Smart Bidding optimise for leads your sales team can close instead of form fills.</p>
+
+<p>This guide explains how offline import works, the GCLID and enhanced conversions routes, the 2026 Data Manager change, a step-by-step setup, how to value each funnel stage, and the errors that quietly break imports. It ends with a copyable stage-mapping and upload worksheet.</p>
+
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#what">What offline conversion import is</a></li>
+<li><a href="#why">Why lead generators need it</a></li>
+<li><a href="#routes">GCLID import vs enhanced conversions for leads</a></li>
+<li><a href="#2026">The 2026 Data Manager change</a></li>
+<li><a href="#setup">Step-by-step setup</a></li>
+<li><a href="#values">Choosing stages and values</a></li>
+<li><a href="#worksheet">Copyable stage-mapping and upload worksheet</a></li>
+<li><a href="#mistakes">Common mistakes and upload errors</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ul>
+
+<h2 id="what">What offline conversion import is</h2>
+<p>Standard <a href="/academy/google-ads-conversion-tracking/">Google Ads conversion tracking</a> fires a tag when something happens on your website: a form submit, a thank-you page view, a click on a phone number. For lead generation that is only the start of the story. The lead still has to be qualified, contacted, quoted and closed, and all of that happens in your CRM, your call center or your sales team's inbox.</p>
+<p>Offline conversion import closes that gap. When a lead reaches a stage you care about, such as "qualified" or "sold", you send Google Ads a record saying "this click produced this outcome, at this time, worth this much". Google attributes it back to the campaign, ad group, keyword and search term that drove the original click, and your reports and bidding start to reflect real business results.</p>
+
+<h2 id="why">Why lead generators need it</h2>
+<p>If the only conversion Google sees is "form submitted", Smart Bidding will find you more form submitters. It has no way to tell a homeowner ready to book from a student filling in forms for a project, or a real Medicare prospect from someone who typed a fake number. Cheap, easy leads look like wins, and campaigns drift toward them.</p>
+<p>Importing what happened next changes what the algorithm is rewarded for. Common results lead generators look for are:</p>
+<ul>
+<li><strong>Bidding on quality:</strong> Target CPA or Target ROAS can optimise toward qualified leads or revenue, not raw volume. See <a href="/academy/google-ads-bidding-strategies/">Google Ads bidding strategies</a> for how each strategy uses conversion data.</li>
+<li><strong>Honest keyword decisions:</strong> a keyword with a low <a href="/academy/what-is-cost-per-lead/">cost per lead</a> but no sales becomes visible, so you can cut it before it eats the budget.</li>
+<li><strong>Fair channel comparisons:</strong> you can judge lead form assets, call ads and landing pages on cost per qualified lead, not just cost per submission.</li>
+</ul>
+<p>It matters most for longer cycles and high-value outcomes: insurance, home services, legal, B2B, education and finance, where one sale can be worth many times the cost of a lead.</p>
+
+<h2 id="routes">GCLID import vs enhanced conversions for leads</h2>
+<p>There are two ways to match an offline outcome back to an ad click.</p>
+<table>
+<thead><tr><th></th><th>GCLID import (legacy)</th><th>Enhanced conversions for leads</th></tr></thead>
+<tbody>
+<tr><td>What identifies the click</td><td>The GCLID added to your landing page URL by auto-tagging</td><td>Hashed first-party data captured on the form (usually email, sometimes phone)</td></tr>
+<tr><td>What you must store</td><td>The GCLID in a hidden form field and CRM field</td><td>The email or phone the lead gave you (you normally have this already)</td></tr>
+<tr><td>Main weakness</td><td>GCLIDs get lost through redirects, form tools and CRM syncs; Google keeps them for 90 days</td><td>Needs a tag set up to capture user data on the form, and consent handling</td></tr>
+<tr><td>Google's position</td><td>Described as a legacy feature</td><td>Recommended upgrade; adds more durable, cross-device matching</td></tr>
+</tbody>
+</table>
+<p>In practice many advertisers send both: keep the GCLID if you have it, and include the hashed email or phone so Google has a second way to match. Google's help pages describe an upgrade path from existing import actions to enhanced conversions for leads, and suggest running the new action alongside the old one before switching which is primary (more on that below).</p>
+
+<h2 id="2026">The 2026 Data Manager change</h2>
+<p>How the data reaches Google has also changed. In May 2026 the Google Ads developer blog announced that the Google Ads API would stop accepting new adopters of offline conversion import, including enhanced conversions for leads, from 15 June 2026. The Data Manager API is now the primary API for importing offline conversions. Developer tokens that were already importing before the cutoff were allowlisted to keep using the Google Ads API while they migrate; others receive an error when they try.</p>
+<p>What this means for you:</p>
+<ul>
+<li><strong>Using a CRM connector (for example HubSpot or Salesforce) or Zapier?</strong> Check the connector's own notes; most of the change happens on their side.</li>
+<li><strong>Building something new in-house?</strong> Build on the Data Manager API, not the Google Ads API's click conversion upload.</li>
+<li><strong>Not a developer?</strong> Google Ads Data Manager (in the Tools menu) can pull conversions from sources such as Google Sheets, cloud storage files or databases on a schedule, with no code.</li>
+<li><strong>Manual CSV upload</strong> in the Google Ads interface still works for small volumes and testing.</li>
+</ul>
+<p>Google's documentation on Data Manager notes that file-based sources are re-read for roughly the last 90 days on each run while database sources look back a shorter window, so check the current help page for your source before you rely on late updates being picked up.</p>
+
+<h2 id="setup">Step-by-step setup</h2>
+<h3>1. Turn on auto-tagging</h3>
+<p>In Google Ads account settings, confirm auto-tagging is on. Without it there is no GCLID on your landing page URLs. Test by clicking one of your own ads (or using ad preview) and checking the URL for <code>gclid=</code>. Keep your <a href="/academy/utm-parameters-guide/">UTM parameters</a> as well; they serve your analytics, the GCLID serves Google Ads.</p>
+
+<h3>2. Capture the click ID and contact data on every lead</h3>
+<p>Add a hidden field to each form and fill it from the URL (and from a first-party cookie, so the value survives if the visitor browses a few pages first). Pass it through to a dedicated CRM field on the lead record. For phone leads, a call tracking platform can store the click ID against the call; see <a href="/academy/call-tracking-101/">call tracking 101</a>. For enhanced conversions for leads, set up the Google tag to capture the email or phone from the form submission.</p>
+
+<h3>3. Create the conversion actions</h3>
+<p>In Goals, create a conversion action for each offline stage you plan to send, choosing "Import" and the click-based option (or the enhanced conversions for leads flow). Name them clearly, for example "Offline - Qualified lead" and "Offline - Sale". Google advises waiting a few hours (its help pages say 4 to 6) after creating a new action before uploading against it.</p>
+
+<h3>4. Decide primary vs secondary</h3>
+<p>Only primary actions feed bidding. A common pattern is to keep the online "Lead submitted" action as primary at first, add the offline stages as secondary, check that volumes and matching look right, and only then switch the stage you want to optimise to primary.</p>
+
+<h3>5. Upload on a schedule</h3>
+<p>Google recommends uploading at least daily, or on a fixed schedule if that is not possible. Fresh data helps bidding; a monthly batch arrives too late for the algorithm to learn from. Uploads must fall within the click ID window: Google keeps GCLIDs for 90 days, and its help pages say uploads that rely on personal data for enhanced conversions are accepted for a shorter period (63 days). If your sale usually closes after that, import an earlier stage, such as "qualified" or "quote sent", that happens inside the window.</p>
+
+<h3>6. Check diagnostics</h3>
+<p>After each upload, open the conversion action's diagnostics and the upload history. Look at the share of rows imported, matched and rejected, and the reasons for rejections. A falling match rate is usually the first sign that a form, redirect or CRM sync has started dropping click IDs.</p>
+
+<h2 id="values">Choosing stages and values</h2>
+<p>You do not need to import every CRM stage. Pick one or two that are reliable, happen often enough to give bidding data, and correlate with revenue.</p>
+<ul>
+<li><strong>Qualified lead:</strong> the lead met your criteria (right location, right product, reachable, consented). Usually the best first stage to optimise for because it happens quickly and often.</li>
+<li><strong>Appointment or quote:</strong> useful in home services and B2B where the sale takes weeks.</li>
+<li><strong>Sale or billable outcome:</strong> the truest signal, but often too slow or too rare to bid on directly.</li>
+</ul>
+<p>For values, use your own numbers. A simple method: value each stage at the average revenue per sale multiplied by the share of leads at that stage that historically become sales. If 1 in 4 qualified leads closes and a sale is worth 800 in your currency, a qualified lead is worth 200. Recalculate every quarter. If you are a publisher or agency paid per lead or per call, use what the buyer pays you for that outcome.</p>
+<p>When the full sale comes later, you can either import it as its own action or use conversion adjustments to restate a value. Keep the number of primary actions small so bidding has a clear goal.</p>
+
+<h2 id="worksheet">Copyable stage-mapping and upload worksheet</h2>
+<p>Fill this in before you build anything. It forces the decisions that most broken imports skip.</p>
+<blockquote>
+<p><strong>A. Stages</strong></p>
+<p>CRM stage name: ________ → Google Ads action name: ________ → Primary / Secondary: ____</p>
+<p>Typical days from click to this stage: ____ (must be well under 90, or under 63 if you rely on personal data)</p>
+<p>Value method: fixed ____ / CRM deal value / stage-probability × average sale</p>
+<p><strong>B. Capture</strong></p>
+<p>Forms with hidden GCLID field: ________ | Cookie fallback: yes / no</p>
+<p>CRM field for click ID: ________ | CRM field for consent: ________</p>
+<p>Phone leads: call tracking stores click ID? yes / no</p>
+<p><strong>C. Delivery</strong></p>
+<p>Route: CRM connector / Data Manager / Data Manager API / manual CSV</p>
+<p>Schedule: daily at ____ | Owner: ________ | Who checks diagnostics weekly: ________</p>
+<p><strong>D. Test</strong></p>
+<p>Test lead submitted on ____ with click ID ____ → appears in upload history on ____ → matched: yes / no</p>
+</blockquote>
+<p>For a manual CSV upload with GCLID, Google's template uses these core columns:</p>
+<table>
+<thead><tr><th>Google Click ID</th><th>Conversion Name</th><th>Conversion Time</th><th>Conversion Value</th><th>Conversion Currency</th></tr></thead>
+<tbody>
+<tr><td>(GCLID from CRM)</td><td>Offline - Qualified lead</td><td>Date, time and time zone of the qualification</td><td>Your stage value</td><td>Your currency code</td></tr>
+</tbody>
+</table>
+<p>The conversion name must match the action name in Google Ads exactly, and the conversion time must be after the click time. Download the current template from the upload screen, since column options can change.</p>
+
+<h2 id="mistakes">Common mistakes and upload errors</h2>
+<ul>
+<li><strong>The click ID never reaches the CRM.</strong> Redirects that strip parameters, form plugins that ignore hidden fields, and CRM syncs that map the field to nothing are the usual causes. Test the whole path with a real ad click.</li>
+<li><strong>Time zone mistakes.</strong> A conversion time that looks earlier than the click (because of a missing or wrong time zone) is rejected. Always include the time zone.</li>
+<li><strong>Uploading too late.</strong> Click IDs older than the window are rejected, and late data teaches bidding nothing. Automate daily.</li>
+<li><strong>Duplicate uploads.</strong> Re-sending the same GCLID, action and time can double count. Upload each stage once per lead and use adjustments for corrections.</li>
+<li><strong>Switching bidding too soon.</strong> Google suggests running a new enhanced conversions for leads action alongside the old import for the longer of three conversion cycles or four weeks before making it primary. Apply the same patience to any new offline goal.</li>
+<li><strong>Too few conversions.</strong> If you only get a handful of sales a month, bid on a higher-volume stage such as qualified leads and keep sales as a secondary action for reporting.</li>
+<li><strong>Ignoring consent.</strong> Only send data you are allowed to use for advertising measurement, and record consent in the CRM. In the US, lead consent rules also matter for the follow-up itself; see our guide to <a href="/academy/tcpa-consent-for-call-centers/">TCPA consent for call centers</a>.</li>
+<li><strong>Slow follow-up.</strong> Import will show you which leads close, but it cannot fix leads that went cold. Pair it with a fast first contact; our <a href="/academy/speed-to-lead-follow-up/">speed-to-lead guide</a> covers that side.</li>
+</ul>
+
+<h2 id="faq">FAQ</h2>
+<h3>Do I still need website conversion tracking if I import offline conversions?</h3>
+<p>Yes. The online lead action gives Google fast, high-volume data and is useful while offline data builds up. Many accounts keep it as primary until offline volumes are reliable, then switch.</p>
+
+<h3>How long after the click can I upload a conversion?</h3>
+<p>Google keeps the GCLID for 90 days, so the conversion must happen and be uploaded inside that window. Uploads that depend on personal data for enhanced conversions have a shorter window (63 days, per Google's help pages). Import an earlier stage if your sales cycle is longer.</p>
+
+<h3>Is GCLID import being shut down?</h3>
+<p>Google calls it a legacy feature and recommends enhanced conversions for leads. Separately, since 15 June 2026 new integrations import through the Data Manager API rather than the Google Ads API. Manual uploads and connectors continue to work; check Google's current help pages for the latest status.</p>
+
+<h3>Can I import phone call outcomes?</h3>
+<p>Yes, if the call can be tied to a click. Call tracking platforms that store the click ID can send outcomes such as "qualified call" or "sale" back to Google Ads. For Google's own call reporting, see our guide to <a href="/academy/google-ads-call-ads/">Google Ads call ads</a>.</p>
+
+<h3>What about leads from lead form assets?</h3>
+<p>Lead form submissions carry a GCLID in the lead data, so you can store it and import qualified outcomes the same way. That is the main way to stop lead forms optimising for easy taps; see our <a href="/academy/google-ads-lead-form-assets/">lead form assets guide</a>.</p>
+
+<h3>Will offline import lower my cost per lead?</h3>
+<p>It often raises the cost per raw lead while lowering the cost per qualified lead or sale, because bidding stops chasing the cheapest submissions. Judge it on the outcome you imported, not on form volume.</p>
+
+<h2 id="next">Next step</h2>
+<p>Offline conversion import is where Google Ads stops guessing and starts learning from your sales results. To build the full system, from account structure to bidding on qualified leads, take our <a href="/academy/courses/google-ads-from-zero/">Google Ads From Zero course</a>, and set up the tracking side properly with <a href="/academy/courses/analytics-tracking-automation/">Analytics, Tracking and Automation</a>. Then use the <a href="/academy/labs/max-cpl/">Max CPL lab</a> to work out what you can afford to pay per lead at each stage, and the <a href="/academy/labs/ppc-profit/">PPC Profit lab</a> to check that the campaigns you scale are actually profitable.</p>
