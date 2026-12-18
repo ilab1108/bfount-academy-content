@@ -1,0 +1,149 @@
+<p><strong>Quick answer:</strong> Impression share is the percentage of eligible auctions in which your Google Ads ad actually showed. Google splits the missing part into two causes: <em>Search lost IS (budget)</em>, when your daily budget ran out, and <em>Search lost IS (rank)</em>, when your Ad Rank (bid plus ad quality) was too low to win. Together with Search impression share they add up to 100%. Fix budget loss with more budget or tighter targeting, fix rank loss with better ads, landing pages and bids, and only chase high impression share on keywords that are profitable at the price it costs.</p>
+
+<p>This guide explains every impression share column, how to read lost budget versus lost rank, when "top" and "absolute top" share matter, how Target impression share bidding works, and how to decide whether more share is worth buying. It ends with a copyable diagnosis worksheet you can use on any Search campaign.</p>
+
+<h2 id="contents">Contents</h2>
+<ul>
+<li><a href="#what">What impression share means</a></li>
+<li><a href="#columns">The impression share columns explained</a></li>
+<li><a href="#budget-rank">Lost IS (budget) vs lost IS (rank)</a></li>
+<li><a href="#top">Top and absolute top impression share</a></li>
+<li><a href="#tis">Target impression share bidding</a></li>
+<li><a href="#worth">Is more impression share worth it?</a></li>
+<li><a href="#worksheet">Copyable diagnosis worksheet</a></li>
+<li><a href="#mistakes">Common mistakes</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ul>
+
+<h2 id="what">What impression share means</h2>
+<p>Every time someone searches a term your keywords match, in a location and at a time your campaign targets, you are <em>eligible</em> to show. Google then runs an auction. Search impression share is the impressions you received divided by the estimated number of impressions you were eligible to receive.</p>
+<p>So if Google estimates you were eligible for 1,000 impressions last week and your ads showed 400 times, your Search impression share is 40%. The other 60% of the time, a searcher who matched your targeting saw competitors instead of you.</p>
+<p>Two points matter before you act on the number:</p>
+<ul>
+<li><strong>Eligibility depends on your own settings.</strong> Keywords, match types, locations, ad schedule, devices and audiences all define the pool. Broaden targeting and the denominator grows, so impression share can fall even when you are showing more often.</li>
+<li><strong>It is an estimate.</strong> Google cannot know exactly how many auctions you would have entered with unlimited budget, so treat small week-to-week moves as noise and look for trends.</li>
+</ul>
+<p>Impression share for Search campaigns covers the Google Search Network itself; search partner traffic is not part of it.</p>
+
+<h2 id="columns">The impression share columns explained</h2>
+<p>You add these from <strong>Columns &gt; Modify columns &gt; Competitive metrics</strong> at campaign, ad group or keyword level (not every column is available at every level).</p>
+<table>
+<thead><tr><th>Column</th><th>What it tells you</th><th>Use it for</th></tr></thead>
+<tbody>
+<tr><td>Search impr. share</td><td>Share of eligible Search impressions you received</td><td>Overall visibility</td></tr>
+<tr><td>Search lost IS (budget)</td><td>Share of eligible impressions missed because the budget ran out</td><td>Deciding whether budget is the bottleneck</td></tr>
+<tr><td>Search lost IS (rank)</td><td>Share missed because Ad Rank was too low</td><td>Spotting bid, ad quality or landing page problems</td></tr>
+<tr><td>Search exact match IS</td><td>Impression share on searches that exactly match your keyword text</td><td>Checking coverage of your core terms, separate from broad reach</td></tr>
+<tr><td>Search top IS</td><td>Share of eligible top-of-page impressions you received (ads shown above organic results)</td><td>Prominence on high-intent terms</td></tr>
+<tr><td>Search abs. top IS</td><td>Share of eligible impressions in the very first ad position</td><td>Brand terms and "position one" goals</td></tr>
+<tr><td>Search lost top IS / abs. top IS (budget, rank)</td><td>Why you missed top or first position</td><td>Diagnosing prominence losses</td></tr>
+<tr><td>Click share</td><td>Estimated share of available clicks you received</td><td>A useful companion, because top positions earn far more of the clicks</td></tr>
+</tbody>
+</table>
+<p>Two reporting quirks catch people out. Very low impression share is shown as "&lt; 10%" and very high lost share as "&gt; 90%", so you cannot average those values precisely. And the Auction insights report, which compares you with competitors, does not show data when your impression share is below 10%.</p>
+
+<h2 id="budget-rank">Lost IS (budget) vs lost IS (rank)</h2>
+<p>This split is the most useful thing impression share gives you, because the two causes need opposite fixes.</p>
+<h3>When lost IS (budget) is high</h3>
+<p>Your ads were eligible and good enough to win, but the daily budget ran out, so Google showed them less often or stopped them for part of the day. Typical signs: the campaign shows "Limited by budget", spend hits the daily budget most days, and performance is fine when ads do run.</p>
+<p>Fixes, in the order to try them:</p>
+<ol>
+<li><strong>Remove waste first.</strong> Add negatives from the search terms report, pause keywords with spend and no conversions, and trim locations or hours that do not convert. Freed budget goes to the auctions that work. See our guides to the <a href="/academy/google-ads-search-terms-report/">search terms report</a> and <a href="/academy/google-ads-ad-schedule/">ad scheduling</a>.</li>
+<li><strong>Raise the budget</strong> if the campaign is profitable at its current cost per lead. This is Google's own recommendation when budget loss is the problem.</li>
+<li><strong>Lower your cost per click</strong> if you cannot add budget: a lower target or bid cap buys more clicks from the same money, at the price of fewer top positions.</li>
+</ol>
+<h3>When lost IS (rank) is high</h3>
+<p>Budget was available but you lost auctions on Ad Rank, which depends on your bid, the expected quality of your ad and landing page, the context of the search and the assets you show. Rank loss usually rises as you expand into broader, more competitive or less relevant searches.</p>
+<p>Fixes:</p>
+<ol>
+<li><strong>Improve relevance.</strong> Tighter ad groups, headlines that echo the keyword, and landing pages that answer the query improve expected click-through rate and landing page experience. Our <a href="/academy/google-ads-quality-score/">Quality Score guide</a> covers each component.</li>
+<li><strong>Add and improve assets</strong> such as sitelinks, callouts and calls, which feed into Ad Rank.</li>
+<li><strong>Raise bids or targets selectively</strong> on keywords that convert at an acceptable cost, rather than across the board.</li>
+<li><strong>Accept the loss</strong> on marginal terms. Some rank loss is healthy: it can mean your bidding strategy is declining auctions that would cost more than they are worth.</li>
+</ol>
+<h3>When both are high</h3>
+<p>Fix rank first. Adding budget to a campaign that loses on quality mostly buys more of the expensive, low-position clicks you are already struggling to win. Better relevance lowers costs per click, which stretches the budget you have.</p>
+
+<h2 id="top">Top and absolute top impression share</h2>
+<p>"Top" means your ad appeared in the block of ads above the organic results; "absolute top" means it was the very first ad. Top IS and absolute top IS show how often you got those positions out of all the times you were eligible to.</p>
+<p>They matter most in three situations:</p>
+<ul>
+<li><strong>Brand campaigns</strong>, where competitors bidding on your name can take the first slot if you do not.</li>
+<li><strong>Call-driven lead generation</strong> on mobile, where the first ad gets the most visible call button. See our <a href="/academy/google-ads-call-ads/">call ads guide</a>.</li>
+<li><strong>Urgent services</strong> (locksmiths, emergency repairs, some insurance queries) where searchers tend to act on the first credible result.</li>
+</ul>
+<p>For most non-brand keywords, chasing position one is expensive. Compare conversion rate and cost per lead at different positions before deciding it is worth paying for.</p>
+
+<h2 id="tis">Target impression share bidding</h2>
+<p>Target impression share is an automated bid strategy that sets your cost-per-click bids to reach a chosen share in one of three locations: <strong>anywhere on the page</strong>, <strong>top of the page</strong>, or the <strong>absolute top of the page</strong>. If you choose 65% absolute top, Google aims to put your ad in first position in about 65% of the auctions it could show in.</p>
+<p>Key settings and behaviour:</p>
+<ul>
+<li><strong>Maximum CPC bid limit.</strong> A cap on the bids the strategy can set. Set it too low and you will not reach your target; leave it uncapped and a competitive keyword can become very expensive.</li>
+<li><strong>Bid adjustments are ignored</strong>, apart from a -100% device adjustment, which still excludes that device.</li>
+<li><strong>It optimises for visibility, not conversions.</strong> It will pay what it takes (up to your cap) to show, whether or not those clicks become leads.</li>
+<li>It can be used on a single campaign or as a portfolio strategy across several.</li>
+</ul>
+<p>Good uses: brand defence, a small set of proven high-intent terms, or awareness goals. For most lead generation campaigns, conversion-based strategies such as Maximize conversions with a target CPA are a better default; our <a href="/academy/google-ads-bidding-strategies/">bidding strategies guide</a> explains how to choose.</p>
+
+<h2 id="worth">Is more impression share worth it?</h2>
+<p>Impression share is a diagnostic, not a goal. 100% sounds ideal, but the last few points are usually the most expensive, because they are the auctions where competitors bid hardest or where your ad is least relevant.</p>
+<p>A simple way to decide:</p>
+<ol>
+<li>Work out the maximum cost per lead you can afford. The <a href="/academy/labs/max-cpl/">Max CPL lab</a> does this from your close rate and margin.</li>
+<li>Compare it with the campaign's current cost per lead or, better, cost per qualified lead.</li>
+<li>If you are well under your maximum and losing share to budget, more budget is likely profitable. If you are near the limit, extra share will probably cost more per lead than you can afford.</li>
+</ol>
+<p>A rough way to size the opportunity: if a campaign spends a given amount with 40% impression share and 50% lost to budget, the missed volume is larger than the volume you currently get. It does not follow that doubling budget doubles leads. Extra impressions often come at different times of day, from slightly different searches and at different costs, so scale in steps (for example 20-30% at a time) and recheck cost per lead after each step.</p>
+
+<h2 id="worksheet">Copyable diagnosis worksheet</h2>
+<p>Pull the last 30 days for each Search campaign (or key ad group) and fill in one row. Then follow the decision column.</p>
+<table>
+<thead><tr><th>Field</th><th>Your value</th><th>How to read it</th></tr></thead>
+<tbody>
+<tr><td>Campaign / ad group</td><td></td><td>Brand, core non-brand, expansion</td></tr>
+<tr><td>Search impr. share</td><td></td><td>Overall visibility</td></tr>
+<tr><td>Search lost IS (budget)</td><td></td><td>Above roughly 10-20%: budget is a real constraint</td></tr>
+<tr><td>Search lost IS (rank)</td><td></td><td>The larger of the two losses is your first problem</td></tr>
+<tr><td>Search exact match IS</td><td></td><td>Low here means you are missing your core terms, not just broad reach</td></tr>
+<tr><td>Top IS / abs. top IS</td><td></td><td>Matters most for brand, calls and urgent services</td></tr>
+<tr><td>Cost per lead (or qualified lead)</td><td></td><td>Compare with your maximum affordable CPL</td></tr>
+<tr><td>Maximum affordable CPL</td><td></td><td>From the Max CPL lab</td></tr>
+<tr><td>Decision</td><td></td><td>See rules below</td></tr>
+</tbody>
+</table>
+<p><strong>Decision rules:</strong></p>
+<ul>
+<li><strong>Budget loss high, CPL well under maximum:</strong> raise budget in steps of 20-30%, recheck after each.</li>
+<li><strong>Budget loss high, CPL near maximum:</strong> cut waste (negatives, schedule, locations) before adding money.</li>
+<li><strong>Rank loss high, exact match IS low:</strong> fix ad relevance and landing pages for core keywords, then raise bids on proven terms.</li>
+<li><strong>Rank loss high, exact match IS fine:</strong> the loss is mostly on broad expansion; accept it or tighten match types.</li>
+<li><strong>Brand campaign under about 90% impression share:</strong> check Auction insights for competitors and consider Target impression share on brand terms.</li>
+</ul>
+<p>The 10-20% and 90% marks above are working rules of thumb for prioritising, not Google benchmarks; adjust them to your margins and market.</p>
+
+<h2 id="mistakes">Common mistakes</h2>
+<ul>
+<li><strong>Treating 100% as the goal.</strong> Profit per lead matters more than visibility.</li>
+<li><strong>Adding budget to fix rank loss.</strong> More money does not fix a low Ad Rank; relevance and bids do.</li>
+<li><strong>Comparing share after a targeting change.</strong> Wider keywords or locations enlarge the eligible pool, so share drops even when impressions rise.</li>
+<li><strong>Averaging "&lt; 10%" and "&gt; 90%" values</strong> as if they were exact numbers.</li>
+<li><strong>Running Target impression share without a bid cap</strong> on competitive non-brand terms.</li>
+<li><strong>Reading campaign-level share only.</strong> A healthy average can hide a core ad group that is losing most of its auctions.</li>
+</ul>
+
+<h2 id="faq">FAQ</h2>
+<h3>What is a good impression share in Google Ads?</h3>
+<p>There is no universal figure. Brand campaigns can usually hold very high share cheaply, while competitive non-brand campaigns may be most profitable well below 50%. Judge it against your cost per lead and your maximum affordable CPL.</p>
+<h3>Why did my impression share drop when impressions went up?</h3>
+<p>Because the eligible pool grew faster than your impressions, usually after broadening match types, adding keywords or locations, or seasonal search growth.</p>
+<h3>Do lost IS (budget) and lost IS (rank) add up to the missing share?</h3>
+<p>Yes. Search impression share, lost IS (budget) and lost IS (rank) together account for 100% of eligible impressions, which is why the split tells you which cause dominates.</p>
+<h3>Does Performance Max report impression share?</h3>
+<p>Impression share columns are built for Search campaigns; Performance Max reporting is more limited, so use the metrics covered in our <a href="/academy/google-ads-performance-max/">Performance Max guide</a> instead.</p>
+<h3>Why is Auction insights empty?</h3>
+<p>Auction insights only shows data once your impression share and volume are high enough; below 10% impression share it stays empty.</p>
+<h3>Should I use Target impression share for lead generation?</h3>
+<p>Mostly on brand terms or a small set of proven, high-intent keywords, with a sensible bid cap. For the bulk of a lead gen account, conversion-based bidding is usually the better choice.</p>
+
+<h2 id="next">Next step</h2>
+<p>Impression share tells you whether budget or Ad Rank is holding a campaign back, and the worksheet above turns that into a decision. To build accounts that win the right auctions from the start, take our <a href="/academy/courses/google-ads-from-zero/">Google Ads From Zero course</a>. Use the <a href="/academy/labs/max-cpl/">Max CPL lab</a> to set the cost per lead you can afford, the <a href="/academy/labs/ppc-profit/">PPC Profit lab</a> to check whether extra spend will stay profitable, and the <a href="/academy/labs/google-ad/">Google Ad lab</a> to write more relevant ads that lift Ad Rank.</p>

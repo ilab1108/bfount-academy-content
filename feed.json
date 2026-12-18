@@ -266,6 +266,17 @@
       "status": "published",
       "updated": "2026-12-16T14:15:00+05:30",
       "body_file": "articles/google-ads-offline-conversion-import.html"
+    },
+    {
+      "slug": "google-ads-impression-share",
+      "title": "Google Ads Impression Share: Lost IS Budget vs Rank",
+      "meta": "What Google Ads impression share means, how to read lost IS (budget) vs lost IS (rank), when to use Target impression share, plus a diagnosis worksheet.",
+      "excerpt": "How to read impression share, lost budget and lost rank in Google Ads, decide whether more visibility is worth paying for, and fix the right problem first.",
+      "category": "search",
+      "author": "BFOUNT Academy Team",
+      "status": "published",
+      "updated": "2026-12-18T14:15:00+05:30",
+      "body_file": "articles/google-ads-impression-share.html"
     }
   ],
   "courses": [
