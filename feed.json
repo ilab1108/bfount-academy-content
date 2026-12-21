@@ -277,6 +277,17 @@
       "status": "published",
       "updated": "2026-12-18T14:15:00+05:30",
       "body_file": "articles/google-ads-impression-share.html"
+    },
+    {
+      "slug": "google-ads-auction-insights",
+      "title": "Google Ads Auction Insights: Read Competitor Data",
+      "meta": "How to read the Google Ads Auction insights report: overlap rate, position above rate, outranking share, and when to respond, plus a competitor log.",
+      "excerpt": "What every Google Ads Auction insights column means, how to read them together, and how to decide whether a competitor change needs a response.",
+      "category": "search",
+      "author": "BFOUNT Academy Team",
+      "status": "published",
+      "updated": "2026-12-21T14:15:00+05:30",
+      "body_file": "articles/google-ads-auction-insights.html"
     }
   ],
   "courses": [
