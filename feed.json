@@ -299,6 +299,17 @@
       "status": "published",
       "updated": "2026-12-23T14:06:13+05:30",
       "body_file": "articles/google-ads-budget.html"
+    },
+    {
+      "slug": "google-ads-audit",
+      "title": "Google Ads Audit: 25-Point Checklist for Lead Gen",
+      "meta": "Run a Google Ads audit in the right order: tracking, settings, search terms, bidding, ads and lead handling, with a copyable 25-point scorecard.",
+      "excerpt": "How to audit a lead generation Google Ads account step by step, score it on 25 checks, and turn the findings into five fixes that matter.",
+      "category": "search",
+      "author": "BFOUNT Academy Team",
+      "status": "published",
+      "updated": "2026-12-25T14:06:20+05:30",
+      "body_file": "articles/google-ads-audit.html"
     }
   ],
   "courses": [
