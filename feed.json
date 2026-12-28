@@ -310,6 +310,17 @@
       "status": "published",
       "updated": "2026-12-25T14:06:20+05:30",
       "body_file": "articles/google-ads-audit.html"
+    },
+    {
+      "slug": "google-ads-account-structure",
+      "title": "Google Ads Account Structure: A Simple Guide + Planner",
+      "meta": "Learn how to structure a Google Ads account: when to add a campaign or an ad group, three example setups, naming rules and a copyable planner.",
+      "excerpt": "When to create a new campaign, when an ad group is enough, and how to avoid splitting a small budget too thinly. Includes three example structures and a copyable planner.",
+      "category": "search",
+      "author": "BFOUNT Academy Team",
+      "status": "published",
+      "updated": "2026-12-28T14:06:17+05:30",
+      "body_file": "articles/google-ads-account-structure.html"
     }
   ],
   "courses": [
