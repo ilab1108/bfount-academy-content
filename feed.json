@@ -321,6 +321,17 @@
       "status": "published",
       "updated": "2026-12-28T14:06:17+05:30",
       "body_file": "articles/google-ads-account-structure.html"
+    },
+    {
+      "slug": "google-ads-not-converting",
+      "title": "Google Ads Clicks but No Conversions? 9 Causes and Fixes",
+      "meta": "Getting Google Ads clicks but no conversions? Follow a five-step diagnosis, see how many clicks you need before worrying, and fix nine common causes.",
+      "excerpt": "A five-gate diagnosis for campaigns that get clicks but no leads: tracking, sample size, traffic, landing page and response. Includes a click table and a copyable worksheet.",
+      "category": "search",
+      "author": "BFOUNT Academy Team",
+      "status": "published",
+      "updated": "2026-12-30T14:06:04+05:30",
+      "body_file": "articles/google-ads-not-converting.html"
     }
   ],
   "courses": [
