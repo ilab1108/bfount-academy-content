@@ -332,6 +332,17 @@
       "status": "published",
       "updated": "2026-12-30T14:06:04+05:30",
       "body_file": "articles/google-ads-not-converting.html"
+    },
+    {
+      "slug": "google-ads-optimization-score",
+      "title": "Google Ads Optimization Score: What to Apply or Dismiss",
+      "meta": "Learn what Google Ads optimization score really measures, which recommendations to apply or dismiss, and how to keep auto-apply under control.",
+      "excerpt": "What the score measures, why 100% is not the goal, and how to judge each recommendation. Includes a decision table, a budget check and a copyable review log.",
+      "category": "search",
+      "author": "BFOUNT Academy Team",
+      "status": "published",
+      "updated": "2027-01-01T14:06:16+05:30",
+      "body_file": "articles/google-ads-optimization-score.html"
     }
   ],
   "courses": [
